@@ -1,0 +1,33 @@
+# Agent Workflow Skills
+
+Small workflows for working with AI agents alongside [Superpowers](https://github.com/obra/superpowers). Start with **Do You Understand**, **Complete List**, and **Concise List** if you want help aligning on the task and getting a usable answer.
+
+## Install
+
+Each folder in [`skills/`](skills/) holds a standalone `SKILL.md`. Ask your agent to inspect the repository and install the skill folders you want into its supported skills directory. For a Codex project, put the folders in `.agents/skills/` at the project root. Keep existing skills with the same name until you have reviewed the differences.
+
+For example, `.agents/skills/do-you-understand/SKILL.md` is the project installation path for **Do You Understand**. Start a fresh session if your agent needs to reload its catalog, then ask it to use the skill by name. The skills are Markdown instructions and require no bundled executables.
+
+## Skills
+
+| Skill | When to use it |
+| --- | --- |
+| [Do You Understand](skills/do-you-understand/SKILL.md) | Check the agent's understanding and agree on next actions. |
+| [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
+| [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
+| [Checklist](skills/checklist/SKILL.md) | Track work and report observed progress. |
+| [What's Next](skills/whats-next/SKILL.md) | Resume work from the most recent verified checkpoint. |
+| [Go Get Context](skills/go-get-context/SKILL.md) | Gather the workspace evidence that changes the task. |
+| [What Skills Should I Use?](skills/what-skills-should-i-use/SKILL.md) | Choose available skills or complementary pairs for a job. |
+| [Review](skills/review/SKILL.md) | Choose a review method and check a deliverable against evidence. |
+| [Handoff and Continue](skills/handoff-and-continue/SKILL.md) | Move work to a new chat or prepare a handoff packet. |
+| [Auto Grill](skills/auto-grill/SKILL.md) | Have the current agent challenge its own plan or design. |
+| [Grill for Truth](skills/grill-for-truth/SKILL.md) | Interview someone to reconstruct an event or test an explanation. |
+| [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
+| [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
+| [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
+| [Roleplay](skills/roleplay/SKILL.md) | Rehearse a conversation one turn at a time. |
+| [Design Wayfinder](skills/design-wayfinder/SKILL.md) | Co-design an interface one inspectable decision at a time. |
+| [Concept Proofs](skills/concept-proofs/SKILL.md) | Show the proposed product journey before implementation. |
+| [Learn and Apply](skills/learn-and-apply/SKILL.md) | Practice a technique and capture verified, reusable guidance. |
+| [Interleaving](skills/interleaving/SKILL.md) | Practice a subject with comparisons, application, and feedback. |
