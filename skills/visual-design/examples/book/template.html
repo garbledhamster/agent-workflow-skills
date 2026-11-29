@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title — $book</title>
+<style>
+:root {
+  --ink: #222923;
+  --green: #3e6350;
+  --line: #8d9b8e;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 11.5pt/1.46 var(--serif); }
+.chapter-mark { display: flex; align-items: center; gap: 12pt; color: var(--green);
+  font: bold 9pt/1.35 var(--sans); text-transform: uppercase; letter-spacing: .13em; }
+.chapter-mark::after { content: ""; border-top: .7pt solid var(--line); flex: 1; }
+h1 { font: normal 30pt/1.06 var(--serif); margin: 16pt 0 19pt; letter-spacing: -.035em; text-wrap: balance; }
+h2 { font: bold 14pt/1.25 var(--serif); margin: 15pt 0 6pt; color: var(--green); }
+header, h1, h2 { break-after: avoid; break-inside: avoid; }
+p { margin: 0; widows: 3; orphans: 3; }
+p + p { text-indent: 1.2em; }
+@media screen {
+  body { background: #efeee9; }
+  main { max-width: 6in; margin: 18px auto; padding: clamp(18px, 8vw, .7in);
+    background: white; box-shadow: 0 1px 7px #353c3222; }
+}
+@page {
+  size: 6in 8.5in;
+  margin-top: .68in; margin-bottom: .65in;
+  font: 8pt Arial, Helvetica, sans-serif; color: #3e6350;
+}
+@page :left {
+  margin-left: .58in; margin-right: .75in;
+  @top-left { content: $book_css; }
+  @bottom-left { content: counter(page); }
+}
+@page :right {
+  margin-left: .75in; margin-right: .58in;
+  @top-right { content: $running_css; }
+  @bottom-right { content: counter(page); }
+}
+@page :first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+@media print {
+  body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="chapter-mark">$label</div><h1>$title</h1></header>
+$content
+</main>
+</body>
+</html>

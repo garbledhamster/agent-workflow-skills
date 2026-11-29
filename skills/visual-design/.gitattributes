@@ -1,0 +1,3 @@
+# Keep the verified example originals byte-identical in Windows checkouts.
+* text=auto eol=lf
+*.png binary

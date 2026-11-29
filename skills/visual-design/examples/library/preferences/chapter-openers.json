@@ -1,0 +1,11 @@
+{
+  "id": "chapter-openers",
+  "choice": "Keep generous space before the first paragraph.",
+  "medium": "book",
+  "scope": "field journal",
+  "source": "Synthetic owner choice in this package example",
+  "example": "Field journal opener",
+  "status": "confirmed",
+  "reason_status": "stated",
+  "reason": "It helps me find the first paragraph when I turn the page."
+}

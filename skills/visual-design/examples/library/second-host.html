@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Repair counter</title>
+<style>body{background:#f4eee6;color:#2e2927;font:1rem/1.5 system-ui;margin:0}main{max-width:40rem;margin:8vh auto;padding:1.25rem}h1{font-size:2.5rem}button{padding:.65rem;margin:.8rem .4rem 0 0}</style>
+<main><h1>Repair counter</h1><field-disclosure label="Pickup instructions">Bring the repair ticket to the workroom.</field-disclosure>
+<p><button id="change">Use workshop purple</button><button id="reset">Restore original accent</button></p></main>
+<script src="original/field-disclosure.js"></script><script>
+const note = document.querySelector("field-disclosure");
+document.querySelector("#change").onclick = () => note.setAttribute("accent","#694477");
+document.querySelector("#reset").onclick = () => note.removeAttribute("accent");
+</script></html>

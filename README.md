@@ -12,6 +12,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 
 | Skill | When to use it |
 | --- | --- |
+| [Visual Design](skills/visual-design/SKILL.md) | Inventory an app or book, choose a treatment in chat, reuse saved designs, and inspect the rendered result. |
 | [Do You Understand](skills/do-you-understand/SKILL.md) | Check the agent's understanding and agree on next actions. |
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |

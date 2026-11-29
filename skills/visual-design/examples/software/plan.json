@@ -1,0 +1,138 @@
+{
+  "pathPrefix": "/",
+  "routes": [
+    "proof.html"
+  ],
+  "maxRoutes": 2,
+  "states": [
+    {
+      "id": "queue-hover",
+      "profiles": ["desktop"],
+      "steps": [{ "do": "hover", "selector": "#open-proof" }],
+      "expect": { "route": "$entry", "selector": "#open-proof:hover" }
+    },
+    {
+      "id": "queue-focus",
+      "steps": [
+        {
+          "do": "tab"
+        },
+        {
+          "do": "focusIs",
+          "selector": "#open-proof"
+        }
+      ],
+      "expect": {
+        "route": "$entry",
+        "selector": "#open-proof:focus-visible"
+      }
+    },
+    {
+      "id": "keyboard-opens-proof",
+      "steps": [
+        {
+          "do": "tab"
+        },
+        {
+          "do": "focusIs",
+          "selector": "#open-proof"
+        },
+        {
+          "do": "key",
+          "key": "Enter"
+        }
+      ],
+      "expect": {
+        "route": "proof.html",
+        "selector": "h1",
+        "text": "Print proof"
+      }
+    },
+    {
+      "id": "open-proof",
+      "steps": [
+        {
+          "do": "activate",
+          "selector": "#open-proof"
+        }
+      ],
+      "expect": {
+        "route": "proof.html",
+        "selector": "h1",
+        "text": "Print proof"
+      }
+    },
+    {
+      "id": "edition-error",
+      "steps": [
+        {
+          "do": "activate",
+          "selector": "#open-proof"
+        },
+        {
+          "do": "fill",
+          "selector": "#copies",
+          "value": "25"
+        },
+        {
+          "do": "activate",
+          "selector": "button[type=submit]"
+        }
+      ],
+      "expect": {
+        "route": "proof.html",
+        "selector": "#error[role=alert]",
+        "text": "outside the range",
+        "focus": "#copies"
+      }
+    },
+    {
+      "id": "edition-recovery",
+      "steps": [
+        {
+          "do": "activate",
+          "selector": "#open-proof"
+        },
+        {
+          "do": "fill",
+          "selector": "#copies",
+          "value": "25"
+        },
+        {
+          "do": "activate",
+          "selector": "button[type=submit]"
+        },
+        {
+          "do": "fill",
+          "selector": "#copies",
+          "value": "4"
+        },
+        {
+          "do": "activate",
+          "selector": "button[type=submit]"
+        }
+      ],
+      "expect": {
+        "route": "proof.html",
+        "selector": "#result[role=status]",
+        "text": "confirmed for 4 prints",
+        "hidden": "#error"
+      }
+    },
+    {
+      "id": "press-authorization",
+      "steps": [
+        {
+          "do": "activate",
+          "selector": "#open-proof"
+        }
+      ],
+      "expect": {
+        "route": "proof.html",
+        "selector": "#press-authorization",
+        "text": "Authorized"
+      },
+      "exploratory": true
+    }
+  ]
+}

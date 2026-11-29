@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print proof · Inkroom</title><link rel="stylesheet" href="inkroom.css"></head><body>
+<header><span class="brand">Inkroom<span class="brand-dot" aria-hidden="true"></span></span><span>Print desk</span></header>
+<main><a id="back" class="back" href="index.html">← Print queue</a><h1>Print proof</h1>
+<form class="proof" novalidate><p class="section-label">Estuary study</p><h2>Edition size</h2>
+<p id="range">Enter a whole number from 1 to 24.</p>
+<label for="copies">Number of prints</label><input id="copies" type="number" min="1" max="24" required value="12" aria-describedby="range">
+<p role="alert" id="error" hidden></p><button class="primary" type="submit">Check edition size</button><p role="status" id="result"></p></form></main>
+<script src="proof.js"></script></body></html>

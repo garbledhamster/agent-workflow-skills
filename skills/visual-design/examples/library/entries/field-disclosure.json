@@ -1,0 +1,24 @@
+{
+  "id": "field-disclosure",
+  "name": "Field disclosure",
+  "aliases": [
+    "field notes",
+    "notebook fold"
+  ],
+  "medium": "software",
+  "kind": "module",
+  "origin": "Original neutral demonstration created for this package",
+  "source": "original/index.html",
+  "preview": "original/index.html",
+  "liked_detail": "The native summary keeps a field note compact until the reader opens it.",
+  "rights": "redistributable",
+  "rights_note": "Neutral example authored for distribution with this skill. No external artwork, widget or font.",
+  "derived_from": "original/index.html",
+  "defaults": "Closed on first mount with forest-green accent #316447 and the summary Field notes.",
+  "adjustments": "Set label and open before mount. Change or remove the accent attribute at any time.",
+  "reset": "Remove the accent attribute. A new instance without open or label restores all defaults.",
+  "files": {
+    "field-disclosure.js": "84617018e54023fd341cd9a73ad00666ee4e0958d0667cb5c897b557a0899e60"
+  },
+  "source_folder": "original"
+}
