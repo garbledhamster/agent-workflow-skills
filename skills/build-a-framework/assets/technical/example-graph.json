@@ -1,0 +1,12 @@
+{
+  "title": "Choose a route",
+  "nodes": [
+    {"id": "start", "label": "What matters?", "detail": "Clarify the outcome before choosing."},
+    {"id": "quick", "label": "Try a small test", "detail": "Check the assumption & record what happens."},
+    {"id": "learn", "label": "Gather more context", "detail": "Ask who can help."}
+  ],
+  "edges": [
+    {"from": "start", "to": "quick", "label": "low cost"},
+    {"from": "start", "to": "learn", "label": "uncertain"}
+  ]
+}

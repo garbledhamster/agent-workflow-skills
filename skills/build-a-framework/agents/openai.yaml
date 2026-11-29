@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a Framework"
+  short_description: "Turn an idea or real practice into a usable framework"
+  default_prompt: "Use $build-a-framework to create or adapt an editable framework, apply it to a case, and leave me a reusable starting point."

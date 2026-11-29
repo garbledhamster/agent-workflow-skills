@@ -28,6 +28,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
 | [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
 | [Roundtable](skills/roundtable/SKILL.md) | Develop a traceable proposal through structured lenses, questions, and review. |
+| [Build a Framework](skills/build-a-framework/SKILL.md) | Create, adapt, apply, and test a reusable framework for a real case. |
 | [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
 | [Roleplay](skills/roleplay/SKILL.md) | Rehearse a conversation one turn at a time. |
 | [Design Wayfinder](skills/design-wayfinder/SKILL.md) | Co-design an interface one inspectable decision at a time. |
