@@ -4,7 +4,7 @@ Small workflows for working with AI agents alongside [Superpowers](https://githu
 
 ## Install
 
-Each folder in [`skills/`](skills/) holds a standalone `SKILL.md`. Ask your agent to inspect the repository and install the skill folders you want into its supported skills directory. For a Codex project, put the folders in `.agents/skills/` at the project root. Keep existing skills with the same name until you have reviewed the differences.
+Each folder in [`skills/`](skills/) holds a `SKILL.md` and any supporting files it references. Copy the entire skill folder so relative links continue to work. Ask your agent to inspect the repository and install the skill folders you want into its supported skills directory. For a Codex project, put the folders in `.agents/skills/` at the project root. Keep existing skills with the same name until you have reviewed the differences.
 
 For example, `.agents/skills/do-you-understand/SKILL.md` is the project installation path for **Do You Understand**. Start a fresh session if your agent needs to reload its catalog, then ask it to use the skill by name. The skills are Markdown instructions and require no bundled executables.
 
@@ -25,6 +25,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Grill for Truth](skills/grill-for-truth/SKILL.md) | Interview someone to reconstruct an event or test an explanation. |
 | [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
 | [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
+| [Roundtable](skills/roundtable/SKILL.md) | Develop a traceable proposal through structured lenses, questions, and review. |
 | [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
 | [Roleplay](skills/roleplay/SKILL.md) | Rehearse a conversation one turn at a time. |
 | [Design Wayfinder](skills/design-wayfinder/SKILL.md) | Co-design an interface one inspectable decision at a time. |

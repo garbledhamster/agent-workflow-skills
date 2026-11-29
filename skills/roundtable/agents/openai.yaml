@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roundtable"
+  short_description: "Develop and verify ideas through shared lenses"
+  default_prompt: "Use $roundtable to examine this idea and develop a traceable proposal."
