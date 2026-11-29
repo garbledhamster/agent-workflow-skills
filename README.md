@@ -6,7 +6,7 @@ Small workflows for working with AI agents alongside [Superpowers](https://githu
 
 Each folder in [`skills/`](skills/) holds a `SKILL.md` and any supporting files it references. Copy the entire skill folder so relative links continue to work. Ask your agent to inspect the repository and install the skill folders you want into its supported skills directory. For a Codex project, put the folders in `.agents/skills/` at the project root. Keep existing skills with the same name until you have reviewed the differences.
 
-For example, `.agents/skills/do-you-understand/SKILL.md` is the project installation path for **Do You Understand**. Start a fresh session if your agent needs to reload its catalog, then ask it to use the skill by name. The skills are Markdown instructions and require no bundled executables.
+For example, `.agents/skills/do-you-understand/SKILL.md` is the project installation path for **Do You Understand**. Start a fresh session if your agent needs to reload its catalog, then ask it to use the skill by name. Most skills consist of Markdown instructions. Publish Skills includes a helper that uses Python 3 and Git.
 
 ## Skills
 
@@ -15,6 +15,8 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Do You Understand](skills/do-you-understand/SKILL.md) | Check the agent's understanding and agree on next actions. |
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
+| [Publish Skills](skills/publish-skills/SKILL.md) | Align release scope, verify the private backup, independently review public files, and install on compatible local agents. |
+| [Where Are We?](skills/where-are-we/SKILL.md) | Zoom out to the current milestone, completed and remaining tasks, and the main goal. Pair with Checklist for ongoing progress updates. |
 | [Checklist](skills/checklist/SKILL.md) | Track work and report observed progress. |
 | [Lookout](skills/lookout/SKILL.md) | Watch a chat or handoff against the user's latest request, or capture reusable skill feedback. Install with Catch Me Up for the intent review. |
 | [Catch Me Up](skills/catch-me-up/SKILL.md) | Reconstruct a project brief, list what it needs, and survey competing products. Install with Competitors. |
