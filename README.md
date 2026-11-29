@@ -16,6 +16,8 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
 | [Checklist](skills/checklist/SKILL.md) | Track work and report observed progress. |
+| [Catch Me Up](skills/catch-me-up/SKILL.md) | Reconstruct a project brief, list what it needs, and survey competing products. Install with Competitors. |
+| [Competitors](skills/competitors/SKILL.md) | Build a sourced inventory of products to study for features, design, or marketing. |
 | [What's Next](skills/whats-next/SKILL.md) | Resume work from the most recent verified checkpoint. |
 | [Go Get Context](skills/go-get-context/SKILL.md) | Gather the workspace evidence that changes the task. |
 | [What Skills Should I Use?](skills/what-skills-should-i-use/SKILL.md) | Choose available skills or complementary pairs for a job. |
