@@ -22,14 +22,17 @@ def main():
     parser.add_argument("--repo-url", required=True)
     parser.add_argument("--branch", required=True)
     parser.add_argument("--skills", nargs="+", required=True)
+    parser.add_argument("--removed-skills", nargs="*", default=[])
     parser.add_argument("--reviewed-commit")
     parser.add_argument("--reviewed-tree")
     args = parser.parse_args()
     url = urlsplit(args.repo_url)
     if url.scheme != "https" or not url.hostname or url.username or url.password or url.query or url.fragment:
         raise ValueError("Use a verified HTTPS repository URL without embedded credentials")
-    if not all(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name) for name in args.skills):
+    if not all(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name) for name in args.skills + args.removed_skills):
         raise ValueError("Invalid skill name")
+    if set(args.skills) & set(args.removed_skills):
+        raise ValueError("A skill cannot be both selected and removed")
     git("check-ref-format", "--branch", args.branch)
     ref = "refs/heads/" + args.branch
     commit = git("rev-parse", "HEAD")
@@ -42,11 +45,17 @@ def main():
     if target not in (parent, commit):
         raise ValueError("Remote base differs; reconcile and review a fresh candidate")
     paths = git("diff", "--no-renames", "--name-only", "-z", parent, commit).rstrip("\0").split("\0")
-    prefixes = tuple("skills/" + name + "/" for name in args.skills)
+    prefixes = tuple("skills/" + name + "/" for name in args.skills + args.removed_skills)
     if not paths or any(path != "README.md" and not path.startswith(prefixes) for path in paths):
         raise ValueError("Candidate includes changes outside the selected packages and root README")
-    for prefix in prefixes:
-        git("cat-file", "-e", commit + ":" + prefix + "SKILL.md")
+    for name in args.skills:
+        git("cat-file", "-e", commit + ":skills/" + name + "/SKILL.md")
+    for name in args.removed_skills:
+        prefix = "skills/" + name + "/"
+        if not any(path.startswith(prefix) for path in paths):
+            raise ValueError("Removed skill has no changed paths: " + name)
+        if git("ls-tree", "-r", "--name-only", commit, "--", prefix):
+            raise ValueError("Removed skill still has tracked files: " + name)
     print(f"Candidate {commit}\nTree {tree}\nBase {parent}")
     for path in paths:
         print(path)
