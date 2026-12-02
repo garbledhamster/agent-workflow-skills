@@ -12,6 +12,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 
 | Skill | When to use it |
 | --- | --- |
+| [Common Procedure](skills/common-procedure/SKILL.md) | Create an illustrated PDF that shows how to complete an everyday task in an existing product. |
 | [Visual Design](skills/visual-design/SKILL.md) | Inventory an app or book, choose a treatment in chat, reuse saved designs, and inspect the rendered result. |
 | [Do You Understand](skills/do-you-understand/SKILL.md) | Check the agent's understanding and agree on next actions. |
 | [Dingus](skills/dingus/SKILL.md) | Pause after a material wrong turn, diagnose the mismatch, agree on a recovery and verify the repair. |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Common Procedure"
+  short_description: "Make a numbered screenshot guide to an everyday task"
+  default_prompt: "Use $common-procedure to show how to do this task in an illustrated PDF."
