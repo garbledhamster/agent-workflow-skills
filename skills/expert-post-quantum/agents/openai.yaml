@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-Quantum Expert"
+  short_description: "Post-quantum migration, evidence and troubleshooting"
+  default_prompt: "Use $expert-post-quantum to review what this cryptographic route actually proves."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-AI Expert"
+  short_description: "AI readiness, workflows, trust and troubleshooting"
+  default_prompt: "Use $expert-post-ai to review this workflow and recommend the next evidence check."

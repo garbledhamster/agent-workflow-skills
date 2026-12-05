@@ -18,6 +18,8 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Do You Understand](skills/do-you-understand/SKILL.md) | Check the agent's understanding and agree on next actions. |
 | [Dingus](skills/dingus/SKILL.md) | Pause after a material wrong turn, diagnose the mismatch, agree on a recovery and verify the repair. |
 | [Engineering Proof](skills/engineering-proof/SKILL.md) | Reverse engineer a system, feature, or function into an illustrated reference PDF and an editable rebuild framework. |
+| [Post-AI Expert](skills/expert-post-ai/SKILL.md) | Assess AI readiness, review agent permissions and output quality, and troubleshoot AI workflows. |
+| [Post-Quantum Expert](skills/expert-post-quantum/SKILL.md) | Plan a post-quantum cryptography migration, verify what a connection protects, and troubleshoot compatibility. |
 | [Gap Review](skills/gap-review/SKILL.md) | Review an idea or deliverable for meaningful omissions, research practical remedies and verify in-scope fixes during an authorized build. |
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
