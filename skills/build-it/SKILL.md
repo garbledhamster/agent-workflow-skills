@@ -16,6 +16,14 @@ Use the Roundtable, Ask de Bono and Auto Grill skills when installed. If a compa
 
 Use existing exchanges if they settled these decisions. On resume, read the agreement and reconcile it against live evidence. Keep the owner's corrections and the decisions they supersede together.
 
+## Keep the build resumable
+
+After both rounds are settled and execution is approved, use Codex's native Goal tools when available. Call `get_goal` first. Reuse the Goal for this build, or use `create_goal` when the thread has no unfinished Goal. State the agreed outcome, authorized target, acceptance evidence, phase order and approval boundaries. Respect a paused Goal and leave unrelated Goals alone. A planning discussion or an edit to this skill does not start a build. When Goals are unavailable, continue within the active session and use the architecture record to resume.
+
+Maintain the [per-thread handoff and check the optional hooks](references/compaction-recovery.md) on the current machine. Before changing hook configuration, ask the owner to opt in. Continue the build using its checkpoint if the owner defers setup or hooks are unavailable.
+
+After compaction, read the saved handoff, then check the existing Goal, actual work, and live worker status. Let running assignments finish, recover completed outputs, and use `followup_task` for an available idle worker with unfinished work. If a worker is gone, recover its partial work before reassigning the remainder within the agreed team scope. Continue the next authorized step and respect saved holds and later user instructions.
+
 ## Let the table resolve the work
 
 Have the table consider the same question together. Open with the outcome, then consider evidence, reactions, alternatives, benefits and failure modes before deciding how to act. Use the selected roundtable methods. The lead asks and answers the next material questions in batches. Consult relevant, authorized owner guidance and project decisions. Attribute any new inference to the agent that made it. Record the reason, evidence, contrary view and what would reopen a consequential decision.
@@ -30,3 +38,5 @@ Investigate gaps and try reversible options within the agreement. Extra work nee
 2. Keep the table's investigations, assignments and cross-ticket checks in the architecture record. Give each an owner, next action and closure evidence. Link the relevant implementation issues. A single table task can span several tickets.
 3. Work ready tickets, review the result and exercise the user journeys through normal entry points. If closed work fails the integrated check, capture the failure, reopen the issue or file a defect, and continue the next round. Before retrying an uncertain write, check what the tracker and target actually received.
 4. Continue until the agreed journeys pass at the authorized target and all in-scope tickets and table tasks are accounted for. If a dependency blocks progress, save the exact remaining check, owner and restart condition. Close on the verified artifact, version, issue states, acceptance evidence and record link.
+
+Once those checks pass, record completion in the handoff. If the native Goal tools are available and the thread has a Goal for this build, use `update_goal` to complete it and verify the returned status.
