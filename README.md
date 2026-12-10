@@ -23,7 +23,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Post-Quantum Expert](skills/expert-post-quantum/SKILL.md) | Plan a post-quantum cryptography migration, verify what a connection protects, and troubleshoot compatibility. |
 | [Build It](skills/build-it/SKILL.md) | Choose the build team in two alignment rounds, then carry every ticket through verified delivery. Includes native Codex Goals and optional compaction recovery. |
 | [Build Debt](skills/build-debt/SKILL.md) | Trace an early choice to later rework, or a recurring burden to the people carrying it. |
-| [Gap Review](skills/gap-review/SKILL.md) | Review an idea or deliverable for meaningful omissions, research practical remedies and verify in-scope fixes during an authorized build. |
+| [Gap Review](skills/gap-review/SKILL.md) | Choose review angles, find meaningful omissions, research remedies and verify in-scope fixes during an authorized build. |
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
 | [Sync Skills](skills/sync-skills/SKILL.md) | Sync skill editions privately, review authorized public releases, and install on compatible local agents. |
@@ -41,7 +41,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Grill for Truth](skills/grill-for-truth/SKILL.md) | Interview someone to reconstruct an event or test an explanation. |
 | [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
 | [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
-| [Roundtable](skills/roundtable/SKILL.md) | Develop a traceable proposal through structured lenses, questions, and review. Install with Ask de Bono for the phase choices. |
+| [Roundtable](skills/roundtable/SKILL.md) | Choose a roster and agenda, run one or more six-hat rounds, and save a traceable proposal. Install with Ask de Bono for the phase choices. |
 | [Ask de Bono](skills/ask-debono/SKILL.md) | Use shared hats and select thinking methods for planning, execution, and testing. |
 | [Build a Framework](skills/build-a-framework/SKILL.md) | Create, adapt, apply, and test a reusable framework for a real case. |
 | [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
