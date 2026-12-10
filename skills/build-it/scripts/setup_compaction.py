@@ -21,9 +21,7 @@ def shell_quote(path):
     value = str(path)
     if os.name != "nt":
         return shlex.quote(value)
-    if any(character in value for character in '%!"\r\n'):
-        raise ValueError("The Windows Python and Codex paths must be safe to pass to the hook shell.")
-    return f'"{value}"'
+    return "'" + value.replace("'", "''") + "'"
 
 
 def atomic_write(path, data):
@@ -52,13 +50,18 @@ def is_build_it_group(group, matcher, label, hook_dir):
     handler = group["hooks"][0]
     if handler.get("type") != "command" or handler.get("statusMessage") != label:
         return False
-    try:
-        arguments = shlex.split(handler.get("command", ""), posix=os.name != "nt")
-    except ValueError:
-        return False
-    if len(arguments) != 2:
-        return False
-    path = Path(arguments[1].strip('"') if os.name == "nt" else arguments[1])
+    command = handler.get("command", "")
+    native = re.fullmatch(r"& '((?:[^']|'')*)' '((?:[^']|'')*)'", command) if os.name == "nt" else None
+    if native:
+        path = Path(native[2].replace("''", "'"))
+    else:
+        try:
+            arguments = shlex.split(command, posix=os.name != "nt")
+        except ValueError:
+            return False
+        if len(arguments) != 2:
+            return False
+        path = Path(arguments[1].strip('"') if os.name == "nt" else arguments[1])
     return path.parent == hook_dir and bool(re.fullmatch(r"build-it-compaction(?:-[a-f0-9]{16})?\.py", path.name))
 
 
@@ -68,27 +71,19 @@ def prepare(home, source):
     hook_dir = home / "hooks"
     digest = sha256(source).hexdigest()
     hook_path = hook_dir / f"build-it-compaction-{digest[:16]}.py"
-    command = f"{shell_quote(Path(sys.executable).resolve())} {shell_quote(hook_path)}"
+    launcher = "& " if os.name == "nt" else ""
+    command = f"{launcher}{shell_quote(Path(sys.executable).resolve())} {shell_quote(hook_path)}"
     installed = []
     for event, (matcher, label) in HOOKS.items():
         groups = config["hooks"].setdefault(event, [])
         if not isinstance(groups, list):
             raise ValueError(f"Expected a list for {event} in hooks.json.")
         owned = [group for group in groups if is_build_it_group(group, matcher, label, hook_dir)]
-        legacy = hook_dir / "build-it-compaction.py"
-        legacy_current = (
-            legacy.is_file()
-            and legacy.read_bytes().replace(b"\r\n", b"\n") == source.replace(b"\r\n", b"\n")
-            and owned
-            and owned[0]["hooks"][0]["command"].endswith(f" {legacy}")
-            and owned[0]["hooks"][0]["command"].startswith(shell_quote(Path(sys.executable).resolve()))
-        )
         current = (
             len(owned) == 1
-            and (
-                (owned[0]["hooks"][0]["command"] == command and hook_path.is_file() and hook_path.read_bytes() == source)
-                or legacy_current
-            )
+            and owned[0]["hooks"][0]["command"] == command
+            and hook_path.is_file()
+            and hook_path.read_bytes() == source
         )
         installed.append(current)
         if not current:
