@@ -27,6 +27,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
 | [Sync Skills](skills/sync-skills/SKILL.md) | Sync skill editions privately, review authorized public releases, and install on compatible local agents. |
+| [Recap](skills/recap/SKILL.md) | Pick up where you left off, recover the reason for a decision, or see what changed since the last recap. |
 | [Where Are We?](skills/where-are-we/SKILL.md) | Zoom out to the current milestone, completed and remaining tasks, and the main goal. Pair with Checklist for ongoing progress updates. |
 | [Checklist](skills/checklist/SKILL.md) | Track work and report observed progress. |
 | [Lookout](skills/lookout/SKILL.md) | Watch a chat or handoff against the user's latest request, or capture reusable skill feedback. Install with Catch Me Up for the intent review. |
