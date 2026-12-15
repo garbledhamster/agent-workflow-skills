@@ -11,23 +11,26 @@ def iso(t):
 
 
 def schedule(start, seconds, now):
-    # The full session uses a short Pulse pass and divides the rest by weight.
-    pulse = min(16, seconds * 0.085)
-    rest = seconds - pulse
-    phases = (("Brief", 13), ("Evidence", 18), ("Pulse", 0), ("Options", 21),
-              ("Benefits", 13), ("Risks", 19), ("Decision", 16))
+    # The full session uses a short Red pass and divides the rest by weight.
+    red = min(16, seconds * 0.085)
+    rest = seconds - red
+    phases = (("Opening Blue", 13), ("White", 18), ("Red", 0), ("Green", 21),
+              ("Yellow", 13), ("Black", 19), ("Closing Blue", 16))
     end = start + timedelta(seconds=seconds)
     result = {"start": iso(start), "end": iso(end), "passes": [],
               "state": "pending" if now < start else "expired"}
     cursor = start
-    for phase, weight in phases:
-        duration = pulse if phase == "Pulse" else rest * weight / 100
+    labels = ("Brief", "Evidence", "Pulse", "Options", "Benefits", "Risks", "Decision")
+    for (hat, weight), phase in zip(phases, labels):
+        duration = red if hat == "Red" else rest * weight / 100
         boundary = cursor + timedelta(seconds=duration)
         if cursor <= now < boundary:
             result["state"] = phase
-        result["passes"].append({"phase": phase, "seconds": round(duration, 6),
+            result["hat_state"] = hat
+        result["passes"].append({"hat": hat, "phase": phase, "seconds": round(duration, 6),
                                  "until": iso(boundary)})
         cursor = boundary
+    result.setdefault("hat_state", result["state"])
     return result
 
 

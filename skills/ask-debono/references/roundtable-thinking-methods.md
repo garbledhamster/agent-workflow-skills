@@ -1,39 +1,51 @@
 # Roundtable thinking methods
 
-Use these original planning prompts inside the host's shared agenda. Let the owner keep a preferred method. This file selects a question for each phase and records the choice. It does not replace the host's facilitation rules.
+Use this reference in opening Blue for every new Roundtable after the topic and intended result are clear. An angle is the question or perspective a phase should emphasize. The methods are how the table explores that angle inside the shared Hats.
+
+## Offer the three choices together
+
+Write one compact menu in chat. For each phase, show a recommended angle and method combination, one materially different alternative, and a short reason tied to the idea for each. Build the options from this brief and the methods below. Choose combinations when the methods do different jobs. Offer a single method when it covers the angle. Show any phase the owner has already settled as selected.
+
+| Phase | Shape the choice around |
+| --- | --- |
+| **Planning** | What should we frame, explore or decide before making a commitment? |
+| **Execution** | What approach, constraint or handoff should guide the work as it gets done? |
+| **Testing** | What evidence would show the result works, and what failure would matter most? |
+
+Use IDs such as P1/P2, E1/E2 and T1/T2. Let the owner accept the recommended set in one reply, mix choices by ID, or name a custom angle or method. Make **Hats only** (`P-H`, `E-H`, `T-H`) and **defer** (`P-D`, `E-D`, `T-D`) available for each phase. Keep the choice in chat so combinations can be entered together. If the owner rules a phase out of the discussion, record it as deferred. If a future phase is relevant to the discussion, label its angle **discussion only** until the owner authorizes the actual work.
+
+If the owner names a method or combination for an identifiable phase, carry it forward. Ask about any phases they left open. An explicit grant to choose the thinking angles lets the facilitator select within that grant and record why. General setup delegation covers the angle choices only when the owner includes them in that grant. Keep an unanswered choice open. Brief all seats on the confirmed choices before substantive hats or dispatch.
 
 ## Method menu
 
-Pair a question with a method. Combine methods only when the second can change the answer. Use each move within the current shared focus.
+Use the [catalog](method-catalog.md) to resolve the selected names, including custom choices. Read each selected card before use. These seven options pair published ideas with the work of a particular phase. The pairings are suggestions from this workflow.
 
-| Method | What to do | What to keep |
+| Method | Job and suggested hat |
+| --- | --- |
+| [Lateral Thinking](methods/lateral-thinking.md) | Generate a genuinely different route in Green. Try a provocation, random entry, or a concept fan. |
+| [CoRT](methods/cort.md) | Widen attention with a named tool. Use Other People’s Views or Consider All Factors to surface perspectives or constraints. Use Consequence and Sequel to look ahead during evaluation. Separate the plus, minus, and interesting parts of PMI across suitable hats so evaluation respects the shared sequence. |
+| [Parallel Thinking](methods/parallel-thinking.md) | The shared Hats already direct the group’s attention together. As a deliberate angle, put distinct possibilities side by side in Green and have everyone examine each through the later shared hats before choosing. |
+| [Six Frames](methods/six-frames.md) | Review information in White. Ask what you need it for, how accurate it is, and how much it helps answer the question. |
+| [Six Value Medals](methods/six-value-medals.md) | Explore who gains and what value changes in Yellow, then assess trade-offs and possible losses in Black. Consider people, the organization, quality, innovation, the wider environment and how others perceive the decision. |
+| [Six Action Shoes](methods/six-action-shoes.md) | Use closing Blue to choose how to act, such as following a routine, gathering evidence, taking emergency action or responding with care. |
+| [Water Logic](methods/water-logic.md) | Map what one perception or event could lead to. Use Green for possible connections and Black to identify which consequential links need an evidence check. |
+
+### Example · Can library patrons collect holds after work?
+
+| Phase | Recommendation | Alternative |
 | --- | --- | --- |
-| Journey walkthrough | Follow one person through a real task, including where they leave and return. | The first step that prevents completion. |
-| Constraint swap | Hold the goal fixed. Change one constraint, then create another option. | Two different ways to meet the goal. |
-| Handoff rehearsal | Walk through the last action of one role and the first action of the next. | The information and authority each role needs. |
-| Small pilot | Pick the smallest reversible trial that could change the decision. | An owner, a boundary and a stopping condition. |
-| Matched comparison | Compare two cases on the same observable outcome. State which differences remain uncontrolled. | The observation that favors one option or leaves a tie. |
-| Exception test | Try the ordinary case and a case where one dependency fails. | A failure signal, its consequence and a recovery check. |
+| Planning | P1 · Pair Other People’s Views with Lateral Thinking. Ask who misses pickup, then look for ways to reach them without extending every shift. | P2 · Use Parallel Thinking to compare two later closing times on the same criteria if the choice is already narrow. |
+| Execution | E1 · Pair Six Action Shoes with Consequence and Sequel. Rehearse who checks out each hold and who handles a failed handoff. | E2 · Use Six Value Medals to examine what convenience costs staff and which service standards to protect. |
+| Testing | T1 · Pair Six Frames with Water Logic. Check whether late returns actually predict missed pickups before using them to estimate demand. | T2 · Use PMI to review an existing trial. Capture gains in Yellow, costs in Black and unexpected possibilities in Green. |
 
-## Offer three choices together
+For a reply of “P1, E-D, T1,” brief the group on access and evidence. Leave execution deferred. If a member proposes a locker during Green, keep exploring access options. Carry their concern about a lost key to Black and report how it changes the recommendation in closing Blue.
 
-State the outcome first. For each open phase, offer a recommended question, a different alternative and the reason each might help. Include the method names and explain how they work together. Tailor the options to the actual decision. Keep existing choices. For example, a team deciding whether to extend library hours could use the following menu.
+## Apply and revisit
 
-| Phase | First option | Alternative |
-| --- | --- | --- |
-| Planning | P1 · Journey walkthrough. Follow a visitor from the bus stop to the desk. Where does the current schedule fail? | P2 · Constraint swap. Start with a fixed staffing budget. Which hours could move without dropping a service? |
-| Execution | E1 · Handoff rehearsal. Walk through one evening shift, including the handoff to the closer. | E2 · Small pilot. Sketch a reservation-only trial that meets the same need with a different operating model. |
-| Testing | T1 · Matched comparison. Compare completed visits and unmet demand across equivalent weeks. | T2 · Exception test. Try a late arrival and a staff absence. What would force the pilot to pause? |
+At each phase, remind the table of the selected angle and use its methods under the relevant shared hats. One shared pass can cover the in-scope angles. When the work runs in separate phases, bring each angle forward when it applies. Record what the choice produced, such as a planning decision, an execution approach or a test with observable evidence. Use only the selected methods for that phase. On a resume or branch, carry forward the recorded selection. If new evidence changes a phase's question or makes the selected combination a poor fit, explain why and bring the owner a revised choice for that phase before changing it.
 
-For this decision, pair the journey walkthrough with a constraint swap to find a workable alternative for visitors who miss the bus. Rehearse the handoff during planning for the small pilot. Pair the matched comparison with an exception test so a good average cannot hide a failed visit.
+## Sources
 
-Accept a mix of IDs, custom angles or a named method the team has available. Preserve the host's existing choices for using its shared sequence alone (P-H, E-H, T-H) or deferring a phase (P-D, E-D, T-D). Only choose on the owner's behalf when they delegate the thinking angles. An unanswered question remains open.
-
-## Put choices to work
-
-1. Brief each participant on the decision, confirmed angles and limits. A discussion about a future phase gives no permission to carry it out.
-2. Keep independent strategy work separate until each participant has returned a result. In the joint review, ask the same question about each option before switching focus.
-3. Keep the selected approach visible. When it stops helping, name the missing question and agree on a change with the owner. Keep useful work from the earlier approach.
-4. On a handoff, carry forward the choice, what it revealed and the next check. If a named method or a requested specialist is unavailable, explain the gap and offer a question the group can still answer.
-
-For the library example, a participant might discover that the last bus leaves before the proposed closing time. Check the route evidence, compare the options again and say whether the finding changes the recommendation. Preserve a dissenting view even if the majority favors the trial.
+- [De Bono’s Serious Creativity essay](https://www.debono.com/serious-creativity-article) and [CoRT sample lessons](https://www.debono.com/de-bono-thinking-lessons-1)
+- [Parallel Thinking](https://books.google.com/books/about/Parallel_Thinking.html?id=nSpAPgAACAAJ) and [Six Frames](https://books.google.com/books/about/Six_Frames.html?id=hPv5sF5AjMYC)
+- [Six Value Medals](https://www.debonogroup.com/services/core-programs/six-value-medals/), [Six Action Shoes](https://www.debono.com/Books/six-action-shoes), and [Water Logic](https://books.google.com/books/about/Water_Logic.html?id=aIylAAAACAAJ)

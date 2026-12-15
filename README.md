@@ -43,7 +43,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
 | [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
 | [Roundtable](skills/roundtable/SKILL.md) | Choose a roster and agenda, run one or more six-hat rounds, and save a traceable proposal. Install with `ask-debono` for the phase choices. |
-| [Self-directed discussion](skills/ask-debono/SKILL.md) | Facilitate timed or regular sessions and follow objections through to the decision. Install the entire `ask-debono` folder. The optional clock uses Python 3.8+ and the standard library. |
+| [Guided thinking sessions](skills/ask-debono/SKILL.md) | Apply [19 methods](skills/ask-debono/references/method-catalog.md) from Edward de Bono’s work to a decision, solo or with a group. Run a timed or regular session. Install the entire `ask-debono` folder. Only the optional clock needs Python 3.8+ (standard library). |
 | [Build a Framework](skills/build-a-framework/SKILL.md) | Create, adapt, apply, and test a reusable framework for a real case. |
 | [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
 | [Roleplay](skills/roleplay/SKILL.md) | Rehearse a conversation one turn at a time. |
