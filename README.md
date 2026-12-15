@@ -42,8 +42,8 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Grill for Truth](skills/grill-for-truth/SKILL.md) | Interview someone to reconstruct an event or test an explanation. |
 | [Deep Thinking](skills/deep-thinking/SKILL.md) | Examine a question through several lenses in one agent session. |
 | [Council](skills/council/SKILL.md) | Compare independent perspectives and examine disagreements. |
-| [Roundtable](skills/roundtable/SKILL.md) | Choose a roster and agenda, run one or more six-hat rounds, and save a traceable proposal. Install with Ask de Bono for the phase choices. |
-| [Ask de Bono](skills/ask-debono/SKILL.md) | Use shared hats and select thinking methods for planning, execution, and testing. |
+| [Roundtable](skills/roundtable/SKILL.md) | Choose a roster and agenda, run one or more six-hat rounds, and save a traceable proposal. Install with `ask-debono` for the phase choices. |
+| [Self-directed discussion](skills/ask-debono/SKILL.md) | Facilitate timed or regular sessions and follow objections through to the decision. Install the entire `ask-debono` folder. The optional clock uses Python 3.8+ and the standard library. |
 | [Build a Framework](skills/build-a-framework/SKILL.md) | Create, adapt, apply, and test a reusable framework for a real case. |
 | [Best Practices](skills/best-practices/SKILL.md) | Find a few evidence-backed practices that fit the situation. |
 | [Roleplay](skills/roleplay/SKILL.md) | Rehearse a conversation one turn at a time. |
