@@ -1,0 +1,33 @@
+# Recovery and optional hooks
+
+Keep one redacted handoff per run. Before dispatch or long work, save and read it back; refresh after assignments, results, holds, or next steps change. Include the goal, agreement and target; phase order, architecture/spec/tracker links and worktree; proof, worker and task IDs, outputs and unrun checks; holds, owners, next actions, suggested skills and the profile's setup/trust choice. Do not include credentials or sensitive data. The helper rejects some common secret-shaped fields, but this is not a complete secret detector: inspect the whole handoff yourself.
+
+On PowerShell use a UTF-8 pipeline such as `Get-Content -Raw -Encoding utf8 handoff.md | python scripts/checkpoint.py save --profile PROFILE --thread THREAD` in PowerShell 7. The input redirection example below uses POSIX shell syntax.
+
+Create the profile directory first and confirm the actual profile and current thread ID. Use Python 3.9 or later. Paths in these examples are placeholders; quote them for your shell. The helper reads Markdown from standard input, at most 65,536 bytes, with first nonblank lines exactly `# Build It Crew handoff` and `Status: active`, `Status: waiting`, or `Status: complete`:
+
+```
+python scripts/checkpoint.py save --profile PROFILE --thread THREAD < handoff.md
+python scripts/checkpoint.py read --profile PROFILE --thread THREAD
+python scripts/checkpoint.py import-legacy --profile PROFILE --source-thread OLD_THREAD --thread NEW_THREAD
+```
+
+Import reads only `PROFILE/build-it-checkpoints/OLD_THREAD.md`, validates its legacy header, UTF-8/BOM, status and size, and writes a separate Crew handoff without deleting the original or overwriting a destination. Verify the source thread and profile yourself first, especially for a new thread. It cannot establish provenance from a filename alone. Reconcile its content and references against current direction before continuing. If the profile or thread cannot be verified, keep the redacted handoff in the authorized architecture record instead.
+
+On recovery, re-route the first authorized unfinished stage after reconciliation using [stage routing](routing.md); preserve past choices as evidence, not current authority. On recovery, check the latest direction, goal, deadline, phase, holds, current tickets, worktree and evidence. List live workers using the host's available tools. Leave running workers alone; verify completed output, follow up with reachable idle workers and recover partial work before considering a replacement. Preserve owner holds until their stated release condition is met. Completed, cancelled, expired and paused work stays stopped. Resume only the first authorized unfinished step; do not infer background execution from a saved checkpoint.
+
+## Optional Codex hooks
+
+Check once per build/profile and after a host change. Status is read-only. Before any setup or migration, use the host’s native configuration and trust facilities to inspect every effective configuration layer and any existing hook. This helper inspects only the selected profile. If an existing pair is verified trusted and actually compatible with Crew recovery, reuse it; do not install a duplicate. A legacy Build It pair is not automatically compatible: verify it can recover Crew without a predecessor dependency. If the host cannot verify effective layers or trust, report that limit and use manual handoffs until resolved. Configured means matching bytes and definitions were found, not that Codex loaded or trusted them. Confirm native loading/trust separately in the actual host. Explain that native trust may require a user action. If unavailable, declined or pending, continue with manual handoffs and do not repeatedly offer setup after the choice has been recorded.
+
+```
+python scripts/setup_compaction.py status --profile PROFILE
+python scripts/setup_compaction.py install --profile PROFILE --confirmed
+python scripts/setup_compaction.py rollback --profile PROFILE --confirmed
+python scripts/setup_compaction.py migrate-legacy --profile PROFILE --confirmed
+python scripts/setup_compaction.py rollback-migration --profile PROFILE --backup MIGRATION_BACKUP --confirmed
+```
+
+Only use `--confirmed` after explicit consent for that exact action. The status check detects matching legacy Build It definitions by event, matcher, label, command syntax and handler path; a partial or full detected legacy pair blocks ordinary installation. Do not treat detection as proof of trusted loading, handler integrity or equivalence. A separately consented `migrate-legacy` requires exactly one detected legacy pair and no Crew pair; it saves the old configuration to the reported backup and swaps only those recognized groups. Preserve that backup. A separately consented `rollback-migration` takes that exact backup and restores its legacy groups while preserving unrelated later edits; ambiguous states stop for manual reconciliation. Check the restored handler and native trust separately. Ordinary `rollback` removes Crew groups without restoring legacy groups; use the migration rollback for a swap. Installation writes a versioned, standalone handler and two bounded hooks into the chosen profile; it preserves unrelated definitions and backs up existing configuration bytes. The tool reports the backup path. Read back the result and confirm other configuration layers before claiming effective coverage. Invalid configuration, a changed versioned handler or a detected concurrent edit stops setup. File replacement is atomic, but a filesystem without compare-and-swap cannot eliminate the final race with another writer; coordinate a single writer. Rollback removes only recognized Crew hook definitions, preserving later unrelated edits; it saves a backup of the pre-rollback configuration and leaves the versioned handler file in place. Inspect backups and restore manually only when doing so will not overwrite subsequent changes.
+
+Simulated `PreCompact` events snapshot active or waiting live handoffs atomically; complete handoffs remove stale snapshots. A compact `SessionStart` returns the path and instructions, never the contents. It falls back to a snapshot only if the live handoff is absent, not when it is invalid or complete. The handler acts only on valid matching session IDs in `CODEX_HOME` when set; otherwise, an installed handler in `PROFILE/hooks` uses its installation profile. The package source run outside that location falls back to `~/.codex`. Confirm the host launches hooks with the intended profile; a conflicting `CODEX_HOME` takes precedence. Ordinary events do nothing. Never report simulated event tests as native trust or loading evidence.

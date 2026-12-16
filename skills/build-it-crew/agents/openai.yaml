@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build It Crew"
+  short_description: "Coordinate builds, independent QA, and acceptance"
+  default_prompt: "Use $build-it-crew to align on my project and carry the agreed work through verified delivery."

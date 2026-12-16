@@ -21,6 +21,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Engineering Proof](skills/engineering-proof/SKILL.md) | Reverse engineer a system, feature, or function into an illustrated reference PDF and an editable rebuild framework. |
 | [Post-AI Expert](skills/expert-post-ai/SKILL.md) | Assess AI readiness, review agent permissions and output quality, and troubleshoot AI workflows. |
 | [Post-Quantum Expert](skills/expert-post-quantum/SKILL.md) | Plan a post-quantum cryptography migration, verify what a connection protects, and troubleshoot compatibility. |
+| [Build It Crew](skills/build-it-crew/README.md) | Coordinate planning, implementation, QA and independent acceptance. A fresh selector checks available skills at each stage. Install the whole folder, including the Python helpers. |
 | [Build It](skills/build-it/SKILL.md) | Choose the build team in two alignment rounds, then carry every ticket through verified delivery. Includes native Codex Goals and optional compaction recovery. |
 | [Build Debt](skills/build-debt/SKILL.md) | Trace an early choice to later rework, or a recurring burden to the people carrying it. |
 | [Gap Review](skills/gap-review/SKILL.md) | Choose review angles, find meaningful omissions, research remedies and verify in-scope fixes during an authorized build. |
