@@ -165,8 +165,15 @@ def dumps(state):
     return json.dumps(state, sort_keys=True, indent=2)
 
 
+def _distinct(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("duplicate clock field")
+    return result
+
+
 def loads(raw):
-    state = json.loads(raw)
+    state = json.loads(raw, object_pairs_hook=_distinct)
     if not isinstance(state, dict) or state.get("version") != 1:
         raise ValueError("unsupported clock state")
     required = {
@@ -212,6 +219,23 @@ def loads(raw):
         and (state["expiry"] is None) != (state["execution_seconds"] is None)
     ):
         raise ValueError("invalid execution clock")
+    started = _parse(state["started"])
+    phase_started = _parse(state["phase_started"])
+    expiry = _parse(state["expiry"]) if state["expiry"] else None
+    if phase_started < started:
+        raise ValueError("invalid phase timeline")
+    if state["phase"] == "planning" and phase_started != started:
+        raise ValueError("invalid planning timeline")
+    if expiry is not None and expiry <= phase_started:
+        raise ValueError("invalid expiry timeline")
+    if state["mode"] == "shared" and expiry is not None:
+        if (expiry - started).total_seconds() <= reserve:
+            raise ValueError("invalid shared reserve")
+    if state["mode"] == "separate" and state["phase"] == "execution" and expiry is not None:
+        if expiry != phase_started + timedelta(seconds=state["execution_seconds"]):
+            raise ValueError("execution expiry does not match budget")
+        if reserve >= state["execution_seconds"]:
+            raise ValueError("invalid execution reserve")
     return state
 
 

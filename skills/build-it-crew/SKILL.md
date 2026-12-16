@@ -27,6 +27,6 @@ Repeat reconciliation, dispatch, test, acceptance and repair within authorized s
 
 ## Finish
 
-Follow [acceptance](references/acceptance.md). A QA pass is provisional. Reopen mismatches through the Planner. Require all agreed outcomes independently accepted on the delivered revision. Verify tracker, record, actual artifact and handoff before closing this run's goal. Planner delivers the result and evidence, with precise limits. A blocked check stays open.
+Follow [acceptance](references/acceptance.md) and [delivery inspection and packing](references/delivery.md). Taskmaster supervises distinct preparation and inspection workers, scaled to the agreement. A QA pass is provisional. Reopen mismatches through the Planner. Require all agreed outcomes independently accepted on the delivered revision. Verify tracker, record, actual artifact and handoff before closing this run's goal. Planner delivers the result and evidence, with precise limits. A blocked check stays open.
 
 If capabilities are missing, complete supported work, state what could not run and name the next owner. Never invent a goal, price, worker, message receipt, authorization, native trust or passing check. See [installation and examples](README.md).

@@ -66,11 +66,19 @@ def gaps(base, report, legacy=False):
         elif not isinstance(routing, dict) or set(routing) != set(stages):
             yield "missing or unexpected routing stages"
         else:
+            triagers = set()
+            worker_ids = {v.strip().casefold() for v in ids if present(v)}
             for stage in stages:
                 row = routing[stage]
                 if not isinstance(row, dict):
                     yield stage + " invalid routing record"
                     continue
+                triager = row.get("triager")
+                if present(triager):
+                    identity = triager.strip().casefold()
+                    if identity in triagers or identity in worker_ids:
+                        yield stage + " repeated or conflicting triager"
+                    triagers.add(identity)
                 for key in ("task", "discovery", "triager", "contribution", "proof"):
                     if not present(row.get(key)):
                         yield stage + " missing routing " + key
