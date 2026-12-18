@@ -13,6 +13,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | Skill | When to use it |
 | --- | --- |
 | [Common Procedure](skills/common-procedure/SKILL.md) | Create an illustrated PDF that shows how to complete an everyday task in an existing product. |
+| [Showcase](skills/showcase/SKILL.md) | Compare visual treatments for a character or collection and assemble an exact-size print proof. Install the full folder for the atlas and renderer. |
 | [Visual Design](skills/visual-design/SKILL.md) | Inventory an app or book, choose a treatment in chat, reuse saved designs, and inspect the rendered result. |
 | [Visual Critique](skills/visual-critique/SKILL.md) | Name what feels off about a visual design and check how a built change fits the rendered site. |
 | [Coming to Terms](skills/coming-to-terms/SKILL.md) | Understand what important words mean in context, why people use them that way, and what that changes about the question. |

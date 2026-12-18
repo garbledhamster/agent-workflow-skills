@@ -1,0 +1,56 @@
+{
+  "title": "AMPLE",
+  "page": {
+    "width": 8.5,
+    "height": 11,
+    "unit": "in"
+  },
+  "layout": "central-hero",
+  "style": {
+    "background": "#F4F0E7",
+    "ink": "#172B35",
+    "accent": "#B45D3E"
+  },
+  "slots": {
+    "hero": {
+      "image": "../assets/sample-character.png",
+      "fit": "contain"
+    },
+    "slot-1": {
+      "image": "../assets/sample-character-1.png",
+      "fit": "contain"
+    },
+    "slot-2": {
+      "image": "../assets/sample-character-2.png",
+      "fit": "contain"
+    },
+    "slot-3": {
+      "image": "../assets/sample-character-3.png",
+      "fit": "contain"
+    },
+    "slot-4": {
+      "image": "../assets/sample-character-4.png",
+      "fit": "contain"
+    },
+    "slot-5": {
+      "image": "../assets/sample-character.png",
+      "fit": "cover"
+    },
+    "slot-6": {
+      "image": "../assets/sample-character-1.png",
+      "fit": "cover"
+    },
+    "slot-7": {
+      "image": "../assets/sample-character-2.png",
+      "fit": "cover"
+    },
+    "slot-8": {
+      "image": "../assets/sample-character-3.png",
+      "fit": "cover"
+    },
+    "slot-9": {
+      "image": "../assets/sample-character-4.png",
+      "fit": "cover"
+    }
+  }
+}
