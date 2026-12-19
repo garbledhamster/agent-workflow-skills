@@ -12,6 +12,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 
 | Skill | When to use it |
 | --- | --- |
+| [The Hunt](skills/the-hunt/SKILL.md) | Catch up on someone's work, find opportunities that fit, and prepare career materials from evidence. |
 | [Common Procedure](skills/common-procedure/SKILL.md) | Create an illustrated PDF that shows how to complete an everyday task in an existing product. |
 | [Showcase](skills/showcase/SKILL.md) | Compare visual treatments for a character or collection and assemble an exact-size print proof. Install the full folder for the atlas and renderer. |
 | [Visual Design](skills/visual-design/SKILL.md) | Inventory an app or book, choose a treatment in chat, reuse saved designs, and inspect the rendered result. |

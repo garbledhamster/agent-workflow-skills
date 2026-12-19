@@ -1,0 +1,9 @@
+# Review an opportunity
+
+Start with the person's verified criteria and recent career evidence. For a search, use evidence from the catch-up to choose job titles, work problems or client needs. Check previously reviewed records before adding an opportunity.
+
+1. If the person has a private career site, open the existing opportunity there with the authorized account or supported connection. Match the employer or client and exact posting or request. Use the site's actual review, draft and source-link controls. When a site is unavailable or has no suitable control, continue in the current conversation or existing tracker. Identify any site check or write that remains pending.
+2. Verify decisive terms at an original source. Record what the work involves, the status and date checked, and any material unknowns about scope, pay, location or schedule. Use the person's tracker and external receipts to verify approvals and action history. A change to a private draft or board stage records working state. It does not establish an application, approval or message delivery.
+3. Assess fit using the work itself and one or two firsthand examples. Explain the strongest match, the most consequential tradeoff and what would change your recommendation. For fixed-price work, clarify what the customer will accept and which work the proposed fee covers.
+4. When asked, prepare the résumé, letter, proposal, outreach draft or rehearsal from supported claims. Preserve the person's preferred format and voice. Flag any missing evidence that would change what they can credibly say. Ask for exact approval before sending, submitting, sharing or scheduling, and verify the actual receipt after any authorized action.
+5. Save and reopen the affected review or draft when you have permission. Keep different versions and actual outcomes distinguishable.
