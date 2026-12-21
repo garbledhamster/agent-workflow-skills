@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-20-local-1",
+  "sources": [
+    {
+      "method": "Common Procedure",
+      "path": "skill:common-procedure/SKILL.md",
+      "sha256": "b6719a3c3949ffd790df4af9972463edb3f0b35d4c38094421681d2dd78d313f",
+      "included": "adapted instructions",
+      "distribution_rights": "cleared for the project-authored adaptation and examples"
+    },
+    {
+      "method": "Local SOP writer",
+      "path": "skill:local-sop-writer/SKILL.md",
+      "sha256": "a6ac524dbe9fb0587c44dcedd445cd347bb965d4dcdea6a5d22caea00127d305",
+      "included": "adapted evidence fields",
+      "distribution_rights": "cleared for the project-authored adaptation and examples"
+    },
+    {
+      "method": "Common Procedure renderer",
+      "path": "skill:common-procedure/scripts/render.py",
+      "sha256": "73d5118a7e64a6b8d5014ee9910f7fb987e650c16f772f2e04a3e3b5f5fb0b65",
+      "included": "used locally to generate sample PDF; script not packaged",
+      "distribution_rights": "renderer not bundled"
+    }
+  ],
+  "dependencies": [
+    "Python",
+    "Pillow",
+    "ReportLab",
+    "Playwright",
+    "Microsoft Edge"
+  ],
+  "examples": [
+    "fair-checkin.html",
+    "fair-procedure.json",
+    "01-entry.png",
+    "02-checkin.png",
+    "03-upload.png",
+    "04-retry.png",
+    "05-success.png",
+    "fair-procedure.pdf",
+    "fair-recovery.md",
+    "06-blank-name.png"
+  ],
+  "regression": "Open fair-checkin.html and repeat the steps in fair-procedure.json. Compare each screenshot marker and note against the observed state. Repeat after changes.",
+  "rights_gate": "The original examples and instructions are licensed under CC BY 4.0. The renderer was used to create the examples and is not bundled. Review permissions again when replacing the source or captures."
+}

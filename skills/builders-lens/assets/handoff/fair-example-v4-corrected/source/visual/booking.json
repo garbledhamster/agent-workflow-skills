@@ -1,0 +1,27 @@
+{
+  "title": "Prevent overlapping room bookings",
+  "reader_question": "What should the team assemble and verify before handing back the booking change?",
+  "steps": [
+    {
+      "label": "Agree overlap rule",
+      "action": "Confirm how start and end times, shared rooms and touching edges behave.",
+      "check": "Write down the expected result for one overlapping and one adjacent pair."
+    },
+    {
+      "label": "Guard all writers",
+      "action": "Apply the same reservation check to the web form and the import path.",
+      "check": "Trace both paths to the shared data constraint."
+    },
+    {
+      "label": "Try competing requests",
+      "action": "Send overlapping test requests through the approved test routes.",
+      "check": "Verify that only one conflicting booking is committed."
+    },
+    {
+      "label": "Recheck conflict recovery",
+      "action": "Correct a rejected reservation and retry it at a free time.",
+      "check": "Verify the final room schedule and record the observed result."
+    }
+  ],
+  "question_type": "sequence"
+}

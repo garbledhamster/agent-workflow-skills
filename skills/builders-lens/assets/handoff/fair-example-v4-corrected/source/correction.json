@@ -1,0 +1,13 @@
+{
+  "fictional": true,
+  "request": "Change the heading to Register a guest",
+  "author": "package author",
+  "checker": "same author; self-check",
+  "environment": "local Windows, headless Microsoft Edge 1280x800",
+  "observed": "Heading, check-in, upload failure and retry observed",
+  "prior": "history/REV-01",
+  "pending": [
+    "independent reviewer",
+    "security review"
+  ]
+}

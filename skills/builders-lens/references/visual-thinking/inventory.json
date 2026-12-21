@@ -1,0 +1,3291 @@
+{
+  "method": "Visual Thinking",
+  "source_revision": "sha256:936bef005e14f2553dacc02e318538fa9b70027dae39e6b2c68f344b1229c1e3",
+  "source_revision_scheme": "Content fingerprint of selected source files, with LF for UTF-8 text",
+  "scope": "Project-authored Visual Thinking snapshot. The package license records Creative Commons Attribution 4.0 for original documentation and drawings and the PDF's separate embedded-font terms.",
+  "rendering": {
+    "svg": "An SVG-capable browser, vector editor or equivalent renderer.",
+    "atlas": "A PDF reader with Letter and Consolas or a verified monospace fallback.",
+    "offline": "Bundled authored guidance, SVGs and Letter atlas. No companion skill to install.",
+    "checks": [
+      "Compare all 71 view IDs and both treatments of 12.2.",
+      "Check rendered badges against notes, connector endpoints, labels and print fit.",
+      "Vary the user's question before choosing a mindset or view.",
+      "If rendering is unavailable, record the missing output and hold its verification."
+    ]
+  },
+  "files": [
+    {
+      "source": "SKILL.md",
+      "path": "workflow.md",
+      "source_digest": "sha256:89809e8d8e78a2e88f550176f3bdbe8c951f52776afbebf0b916386c0085577d",
+      "snapshot_digest": "sha256:89809e8d8e78a2e88f550176f3bdbe8c951f52776afbebf0b916386c0085577d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/example-atlas.pdf",
+      "path": "assets/example-atlas.pdf",
+      "source_digest": "sha256:dff161ff147a651826fb458d7dab7e33a1aea65052f4e3b7dffe5e2654919f0c",
+      "snapshot_digest": "sha256:205e072665db75c277fcdf33a4787c24be23b2ca01f573bc24d30ab07a3293c2",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for the original drawings and document content under CC BY 4.0. The embedded Consolas subset remains under Microsoft's font embedding terms; see LICENSE.md."
+    },
+    {
+      "source": "references/view-menu.md",
+      "path": "references/view-menu.md",
+      "source_digest": "sha256:49b578a7ff786303c4c50cfead14e48445d89bd76b8e59b428225111daf22dfc",
+      "snapshot_digest": "sha256:7173193782cfe137ac6ff8e2ab81f611698020a9a522db25eea2dfebe856ac8c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/drawing.md",
+      "path": "references/drawing.md",
+      "source_digest": "sha256:f1151d7d1d6e4eeb0c9ef84022abf48616318a355ae07901f9bdfe49d0daf2e9",
+      "snapshot_digest": "sha256:f1151d7d1d6e4eeb0c9ef84022abf48616318a355ae07901f9bdfe49d0daf2e9",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/grilling.md",
+      "path": "references/grilling.md",
+      "source_digest": "sha256:76836aa334bea2e616a9172255775191c3da5ba8a0582b49262cc897bb8c1cf5",
+      "snapshot_digest": "sha256:76836aa334bea2e616a9172255775191c3da5ba8a0582b49262cc897bb8c1cf5",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/strategy.md",
+      "path": "references/strategy.md",
+      "source_digest": "sha256:bbef248b7bfc6255f4aac86c61bdc8f7b4b7928b8ce31b18c63edcfb91c6cf77",
+      "snapshot_digest": "sha256:bbef248b7bfc6255f4aac86c61bdc8f7b4b7928b8ce31b18c63edcfb91c6cf77",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/architecture.md",
+      "path": "references/architecture.md",
+      "source_digest": "sha256:abbce54545eb5fe915c8f70924e97d0bae85292caa36740deb8c2d98c204d966",
+      "snapshot_digest": "sha256:abbce54545eb5fe915c8f70924e97d0bae85292caa36740deb8c2d98c204d966",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/engineering.md",
+      "path": "references/engineering.md",
+      "source_digest": "sha256:770f0420cfe20b1261ab7bf71f5055266b07fdc6835b1db26a7400584ea9efff",
+      "snapshot_digest": "sha256:c1a57b5275eee8cdba6a02a509f483a0b366e7018f8b8ff49b49ac81b1739a22",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "references/operations.md",
+      "path": "references/operations.md",
+      "source_digest": "sha256:8de17f6005232379a0220bd454561e590963f4d8731f0e866ebfff256067a589",
+      "snapshot_digest": "sha256:8de17f6005232379a0220bd454561e590963f4d8731f0e866ebfff256067a589",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/01-1.svg",
+      "path": "assets/examples/01-1.svg",
+      "source_digest": "sha256:0b2e61518001f268e816810376ce16c90140d0d3334bd274b61d960ba47bc93a",
+      "snapshot_digest": "sha256:0b2e61518001f268e816810376ce16c90140d0d3334bd274b61d960ba47bc93a",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/01-2.svg",
+      "path": "assets/examples/01-2.svg",
+      "source_digest": "sha256:fe7ca3eef8ac29588bb9708f1615ebab7a24ba8ab327a0a51de394bd71705f65",
+      "snapshot_digest": "sha256:fe7ca3eef8ac29588bb9708f1615ebab7a24ba8ab327a0a51de394bd71705f65",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/01-3.svg",
+      "path": "assets/examples/01-3.svg",
+      "source_digest": "sha256:cde595bfb44952d1537d63da4b86679675e53532f48c7e0cfe63d6c5faf9b224",
+      "snapshot_digest": "sha256:cde595bfb44952d1537d63da4b86679675e53532f48c7e0cfe63d6c5faf9b224",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/02-1.svg",
+      "path": "assets/examples/02-1.svg",
+      "source_digest": "sha256:2b388ce569c85455c6c933d8d4b069c2337fb23a1d4cf13cdc0027ebe80e9ed8",
+      "snapshot_digest": "sha256:2b388ce569c85455c6c933d8d4b069c2337fb23a1d4cf13cdc0027ebe80e9ed8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/02-2.svg",
+      "path": "assets/examples/02-2.svg",
+      "source_digest": "sha256:08d9c8499d30bf8f0c4bcebd37211e4b5fc39d6941ced732ea2983918d2beedc",
+      "snapshot_digest": "sha256:08d9c8499d30bf8f0c4bcebd37211e4b5fc39d6941ced732ea2983918d2beedc",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/02-3.svg",
+      "path": "assets/examples/02-3.svg",
+      "source_digest": "sha256:9f7c81cb16147226cd63dd4b089949e158ded8033196b6c67d35329dd689e4fa",
+      "snapshot_digest": "sha256:9f7c81cb16147226cd63dd4b089949e158ded8033196b6c67d35329dd689e4fa",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/03-1.svg",
+      "path": "assets/examples/03-1.svg",
+      "source_digest": "sha256:900d7f07ded6d2cbcba0af58e1e209ebd97556048e01bbbdd5190df6e6f67efd",
+      "snapshot_digest": "sha256:900d7f07ded6d2cbcba0af58e1e209ebd97556048e01bbbdd5190df6e6f67efd",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/03-2.svg",
+      "path": "assets/examples/03-2.svg",
+      "source_digest": "sha256:b901d984bdfa789387eb1186ef585c9dfac3a781d9ba39f830c0091e07a15856",
+      "snapshot_digest": "sha256:b901d984bdfa789387eb1186ef585c9dfac3a781d9ba39f830c0091e07a15856",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/03-3.svg",
+      "path": "assets/examples/03-3.svg",
+      "source_digest": "sha256:e95110207721b7606b607ac57f90a577ea5e8ff3f8b43c54d3a155e2416c65f7",
+      "snapshot_digest": "sha256:e95110207721b7606b607ac57f90a577ea5e8ff3f8b43c54d3a155e2416c65f7",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/04-1.svg",
+      "path": "assets/examples/04-1.svg",
+      "source_digest": "sha256:8f4006935d535bb28fdc97feb3b390858fb7fb15afe47c7747b3f53236119b5d",
+      "snapshot_digest": "sha256:8f4006935d535bb28fdc97feb3b390858fb7fb15afe47c7747b3f53236119b5d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/04-2.svg",
+      "path": "assets/examples/04-2.svg",
+      "source_digest": "sha256:5a3ed29404394cef9466107db5aef599cb15500b54feeadda777a15bb387077e",
+      "snapshot_digest": "sha256:5a3ed29404394cef9466107db5aef599cb15500b54feeadda777a15bb387077e",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/04-3.svg",
+      "path": "assets/examples/04-3.svg",
+      "source_digest": "sha256:02aac53b99fde37336878362c0187af973b3ffcc484a4f519bd24098153ecb8d",
+      "snapshot_digest": "sha256:02aac53b99fde37336878362c0187af973b3ffcc484a4f519bd24098153ecb8d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/05-1.svg",
+      "path": "assets/examples/05-1.svg",
+      "source_digest": "sha256:9ea6ffdbf477aa42fa8472a4e362227c635756c0a76a434430791bc3d10433bf",
+      "snapshot_digest": "sha256:9ea6ffdbf477aa42fa8472a4e362227c635756c0a76a434430791bc3d10433bf",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/05-2.svg",
+      "path": "assets/examples/05-2.svg",
+      "source_digest": "sha256:ea34a6675e23942cf35fddabf7f3c7ae42969a9d63880f156768736edac8d640",
+      "snapshot_digest": "sha256:ea34a6675e23942cf35fddabf7f3c7ae42969a9d63880f156768736edac8d640",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/05-3.svg",
+      "path": "assets/examples/05-3.svg",
+      "source_digest": "sha256:64250994fefd26cea6002a588387c4540760959e970eae7961d1e422ab1930e8",
+      "snapshot_digest": "sha256:64250994fefd26cea6002a588387c4540760959e970eae7961d1e422ab1930e8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/06-1.svg",
+      "path": "assets/examples/06-1.svg",
+      "source_digest": "sha256:a984e2a00748387b42aff6a6489a0fe0ac9cf43975b30d48067e18e7dd654c44",
+      "snapshot_digest": "sha256:a984e2a00748387b42aff6a6489a0fe0ac9cf43975b30d48067e18e7dd654c44",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/06-2.svg",
+      "path": "assets/examples/06-2.svg",
+      "source_digest": "sha256:7c7e2d0318c51a529c565225b2fed6199c55eed01bdeac63438e4a48042ef397",
+      "snapshot_digest": "sha256:7c7e2d0318c51a529c565225b2fed6199c55eed01bdeac63438e4a48042ef397",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/06-3.svg",
+      "path": "assets/examples/06-3.svg",
+      "source_digest": "sha256:69a81260291dd2532138d26ba1ff00905218f2f01c3c32ff1a62c2af870c945c",
+      "snapshot_digest": "sha256:69a81260291dd2532138d26ba1ff00905218f2f01c3c32ff1a62c2af870c945c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/07-1.svg",
+      "path": "assets/examples/07-1.svg",
+      "source_digest": "sha256:c1089f678fc2cc27ebfce27fb5555fb1109c9ec73de685e94820f1e37f3f575c",
+      "snapshot_digest": "sha256:c1089f678fc2cc27ebfce27fb5555fb1109c9ec73de685e94820f1e37f3f575c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/07-2.svg",
+      "path": "assets/examples/07-2.svg",
+      "source_digest": "sha256:3163fc6b316dc5ea3a152a89136e276232e4fcbdf3f54ca2c9ed6fcab6d0fa9b",
+      "snapshot_digest": "sha256:3163fc6b316dc5ea3a152a89136e276232e4fcbdf3f54ca2c9ed6fcab6d0fa9b",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/07-3.svg",
+      "path": "assets/examples/07-3.svg",
+      "source_digest": "sha256:8523531ffd878d9bf1c25bb4972058ecd6a08815c55f9060d4d6186d014388cc",
+      "snapshot_digest": "sha256:8523531ffd878d9bf1c25bb4972058ecd6a08815c55f9060d4d6186d014388cc",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/08-1.svg",
+      "path": "assets/examples/08-1.svg",
+      "source_digest": "sha256:faa2952458532774c5a8cf4661b40aa68838daafc2752d4dc0fe98319f0df63d",
+      "snapshot_digest": "sha256:faa2952458532774c5a8cf4661b40aa68838daafc2752d4dc0fe98319f0df63d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/08-2.svg",
+      "path": "assets/examples/08-2.svg",
+      "source_digest": "sha256:8d387bcc104a993a0acb5cb13dc5d7ff212125681e13a1b2c3200d556ce639d5",
+      "snapshot_digest": "sha256:8d387bcc104a993a0acb5cb13dc5d7ff212125681e13a1b2c3200d556ce639d5",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/08-3.svg",
+      "path": "assets/examples/08-3.svg",
+      "source_digest": "sha256:9f6e1cc657d12cc9ccb2cad698af0f64aa01cac9ed37119339b106c71f766b7c",
+      "snapshot_digest": "sha256:9f6e1cc657d12cc9ccb2cad698af0f64aa01cac9ed37119339b106c71f766b7c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/09-1.svg",
+      "path": "assets/examples/09-1.svg",
+      "source_digest": "sha256:e0905ccce6d3c5ab1f6ba4cadc5795b5d44fc7db689fb5d9784dd93e4659cf01",
+      "snapshot_digest": "sha256:e0905ccce6d3c5ab1f6ba4cadc5795b5d44fc7db689fb5d9784dd93e4659cf01",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/09-2.svg",
+      "path": "assets/examples/09-2.svg",
+      "source_digest": "sha256:64e0eae75600eb534070b9a98b4add67fe89cf2fbf1b694adf8f739d94a2f4f8",
+      "snapshot_digest": "sha256:64e0eae75600eb534070b9a98b4add67fe89cf2fbf1b694adf8f739d94a2f4f8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/09-3.svg",
+      "path": "assets/examples/09-3.svg",
+      "source_digest": "sha256:3f2c6cd85c02074e9e227378af81b9cd997c730e18b16a653555412c58dbd5c8",
+      "snapshot_digest": "sha256:3f2c6cd85c02074e9e227378af81b9cd997c730e18b16a653555412c58dbd5c8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/10-1.svg",
+      "path": "assets/examples/10-1.svg",
+      "source_digest": "sha256:aa8a127a5d13f91ab6df209e8203dd9e43b745ea288364b0af736c05dd65a6d2",
+      "snapshot_digest": "sha256:aa8a127a5d13f91ab6df209e8203dd9e43b745ea288364b0af736c05dd65a6d2",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/10-2.svg",
+      "path": "assets/examples/10-2.svg",
+      "source_digest": "sha256:0e56e1a6cfe9d0c965dc5ecc581937d391d8a214a76c317340eae83307af02ac",
+      "snapshot_digest": "sha256:0e56e1a6cfe9d0c965dc5ecc581937d391d8a214a76c317340eae83307af02ac",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/10-3.svg",
+      "path": "assets/examples/10-3.svg",
+      "source_digest": "sha256:b691b39ec5b3422dca2c36633af15438c25f122b3ee3cd0c4a4c13bc7cc7893c",
+      "snapshot_digest": "sha256:b691b39ec5b3422dca2c36633af15438c25f122b3ee3cd0c4a4c13bc7cc7893c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/11-1.svg",
+      "path": "assets/examples/11-1.svg",
+      "source_digest": "sha256:746c4ea6558cb9f44d7aeeac2580e7b622b8db35658f672542da960b8ad3ec0d",
+      "snapshot_digest": "sha256:746c4ea6558cb9f44d7aeeac2580e7b622b8db35658f672542da960b8ad3ec0d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/11-2.svg",
+      "path": "assets/examples/11-2.svg",
+      "source_digest": "sha256:133bdbbf12564cfd0273dac13d7e0a8b24152735c3327967c4a6d6792d8b4d62",
+      "snapshot_digest": "sha256:133bdbbf12564cfd0273dac13d7e0a8b24152735c3327967c4a6d6792d8b4d62",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/11-3.svg",
+      "path": "assets/examples/11-3.svg",
+      "source_digest": "sha256:b5c65e613cd6b1502d267a5de3536090dbf3474ce8539cd2d3da3f4cf958f3af",
+      "snapshot_digest": "sha256:b5c65e613cd6b1502d267a5de3536090dbf3474ce8539cd2d3da3f4cf958f3af",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/12-1.svg",
+      "path": "assets/examples/12-1.svg",
+      "source_digest": "sha256:c6285ad0745950fae19050dda90a314b18a5037c0f831f1a2016c321cfec1b69",
+      "snapshot_digest": "sha256:c6285ad0745950fae19050dda90a314b18a5037c0f831f1a2016c321cfec1b69",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/12-2-behavior.svg",
+      "path": "assets/examples/12-2-behavior.svg",
+      "source_digest": "sha256:9020024325b26649777d6e586c0cd3bdc6162ca526208dadfe7a5613202dc89b",
+      "snapshot_digest": "sha256:9020024325b26649777d6e586c0cd3bdc6162ca526208dadfe7a5613202dc89b",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/12-2.svg",
+      "path": "assets/examples/12-2.svg",
+      "source_digest": "sha256:84f0b4ece795cff2b175a4621e6a79c4f774d2c9d7efe2b3efa9611a9ede57ef",
+      "snapshot_digest": "sha256:84f0b4ece795cff2b175a4621e6a79c4f774d2c9d7efe2b3efa9611a9ede57ef",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/13-1.svg",
+      "path": "assets/examples/13-1.svg",
+      "source_digest": "sha256:e2ee1d8afa58d43224e043a7cea3250f2624783615429c81a5c5d4b71f086a12",
+      "snapshot_digest": "sha256:e2ee1d8afa58d43224e043a7cea3250f2624783615429c81a5c5d4b71f086a12",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/13-2.svg",
+      "path": "assets/examples/13-2.svg",
+      "source_digest": "sha256:df1eb43f7223861fcad060479781810da1508e1dc370d3122438a80b4b043d09",
+      "snapshot_digest": "sha256:df1eb43f7223861fcad060479781810da1508e1dc370d3122438a80b4b043d09",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/13-3.svg",
+      "path": "assets/examples/13-3.svg",
+      "source_digest": "sha256:31b994c294fee32f2081489943f0a18efbac72fa9d61ce97c92c90750deed3bf",
+      "snapshot_digest": "sha256:31b994c294fee32f2081489943f0a18efbac72fa9d61ce97c92c90750deed3bf",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/14-1.svg",
+      "path": "assets/examples/14-1.svg",
+      "source_digest": "sha256:8ddbceba1bfc6d12f43198f02e37277afe1c9207a2e2ddbc7a42852a2d5ab0a8",
+      "snapshot_digest": "sha256:8ddbceba1bfc6d12f43198f02e37277afe1c9207a2e2ddbc7a42852a2d5ab0a8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/14-2.svg",
+      "path": "assets/examples/14-2.svg",
+      "source_digest": "sha256:c9ac128df381834b1d32341d588a9bfd3e27fb296cda14c71535fe5701029452",
+      "snapshot_digest": "sha256:c9ac128df381834b1d32341d588a9bfd3e27fb296cda14c71535fe5701029452",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/14-3.svg",
+      "path": "assets/examples/14-3.svg",
+      "source_digest": "sha256:119c3b2bde3ec0d95cd5f9e59d0900cd6dda65182999c123f8614514393c9c01",
+      "snapshot_digest": "sha256:d93e50962bda7060d9285cc4cf7b3365256a33f8321386c43ae5ac5dbdc5e76f",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/15-1.svg",
+      "path": "assets/examples/15-1.svg",
+      "source_digest": "sha256:932eb4f4753fe4a48f435c9988157a6c1c6a8e7c92c4ad67dfb005a8ddeb7a65",
+      "snapshot_digest": "sha256:932eb4f4753fe4a48f435c9988157a6c1c6a8e7c92c4ad67dfb005a8ddeb7a65",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/15-2.svg",
+      "path": "assets/examples/15-2.svg",
+      "source_digest": "sha256:7328df590348d1b953c32a6359d267738d6c27942faa94ce3b35b006be0b30a9",
+      "snapshot_digest": "sha256:7328df590348d1b953c32a6359d267738d6c27942faa94ce3b35b006be0b30a9",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/15-3.svg",
+      "path": "assets/examples/15-3.svg",
+      "source_digest": "sha256:f9d59c43d98095beee10f7653df2a64fce782926b44837eabcf415d4c0851883",
+      "snapshot_digest": "sha256:f9d59c43d98095beee10f7653df2a64fce782926b44837eabcf415d4c0851883",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/16-1.svg",
+      "path": "assets/examples/16-1.svg",
+      "source_digest": "sha256:cc97cc24bd3d62d8d0f6121d76aab916f52ed605ce69b17a2816e4fe9c88bb52",
+      "snapshot_digest": "sha256:cc97cc24bd3d62d8d0f6121d76aab916f52ed605ce69b17a2816e4fe9c88bb52",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/16-2.svg",
+      "path": "assets/examples/16-2.svg",
+      "source_digest": "sha256:667ad088511a2b6deb8c490ec3dd39b1682cfd2b986b41f6dc405ecbb9aff509",
+      "snapshot_digest": "sha256:667ad088511a2b6deb8c490ec3dd39b1682cfd2b986b41f6dc405ecbb9aff509",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/16-3.svg",
+      "path": "assets/examples/16-3.svg",
+      "source_digest": "sha256:2f39343b3228bea6af9ec51e40fcee94d664f7e5c499ebadc7946600bf8247af",
+      "snapshot_digest": "sha256:2f39343b3228bea6af9ec51e40fcee94d664f7e5c499ebadc7946600bf8247af",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/17-1.svg",
+      "path": "assets/examples/17-1.svg",
+      "source_digest": "sha256:d800bb4c40e18cb2284a01d1e096353f8f09a132d88e04df4b2d87c4cae69d80",
+      "snapshot_digest": "sha256:d800bb4c40e18cb2284a01d1e096353f8f09a132d88e04df4b2d87c4cae69d80",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/17-2.svg",
+      "path": "assets/examples/17-2.svg",
+      "source_digest": "sha256:6d447278e3dcfde32bdf399246b43e55f3b4f21218582dee3974c3005d64619a",
+      "snapshot_digest": "sha256:6d447278e3dcfde32bdf399246b43e55f3b4f21218582dee3974c3005d64619a",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/17-3.svg",
+      "path": "assets/examples/17-3.svg",
+      "source_digest": "sha256:08b1bb992c5e288c31a8705bc9e0e8e21b30b63f40c47a65c61065a09b8999e8",
+      "snapshot_digest": "sha256:08b1bb992c5e288c31a8705bc9e0e8e21b30b63f40c47a65c61065a09b8999e8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/18-1.svg",
+      "path": "assets/examples/18-1.svg",
+      "source_digest": "sha256:5edb98ce58427980f76466ca37835c277abf1131fa63204ba9ba82257ce0ef1d",
+      "snapshot_digest": "sha256:5edb98ce58427980f76466ca37835c277abf1131fa63204ba9ba82257ce0ef1d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/18-2.svg",
+      "path": "assets/examples/18-2.svg",
+      "source_digest": "sha256:ee5671144b81f6a72fc81cda59eb7020d5c4364a2a2f4830587b82a28aea286a",
+      "snapshot_digest": "sha256:ee5671144b81f6a72fc81cda59eb7020d5c4364a2a2f4830587b82a28aea286a",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/18-3.svg",
+      "path": "assets/examples/18-3.svg",
+      "source_digest": "sha256:615160754d4b248103d399ff18f3bd44749a6aae8057f7d38aebd6de68822593",
+      "snapshot_digest": "sha256:615160754d4b248103d399ff18f3bd44749a6aae8057f7d38aebd6de68822593",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/19-1.svg",
+      "path": "assets/examples/19-1.svg",
+      "source_digest": "sha256:654befb1564605eeee93db873881bb647077aaf98732b8887a4f97b1602c6c0c",
+      "snapshot_digest": "sha256:654befb1564605eeee93db873881bb647077aaf98732b8887a4f97b1602c6c0c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/19-2.svg",
+      "path": "assets/examples/19-2.svg",
+      "source_digest": "sha256:a62d91afd5505d272a667ea87076023032f8d2df1c4a0bf7381219930f7039c0",
+      "snapshot_digest": "sha256:a62d91afd5505d272a667ea87076023032f8d2df1c4a0bf7381219930f7039c0",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/19-3.svg",
+      "path": "assets/examples/19-3.svg",
+      "source_digest": "sha256:56b894803f86282920c512da01281e28d8518e35ce1efc461a8ea1c975c62155",
+      "snapshot_digest": "sha256:56b894803f86282920c512da01281e28d8518e35ce1efc461a8ea1c975c62155",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/20-1.svg",
+      "path": "assets/examples/20-1.svg",
+      "source_digest": "sha256:d47e5f789e4aa5de9e9b6c648d19931fa1ae3ec2428d54f687804d9b364581f8",
+      "snapshot_digest": "sha256:d47e5f789e4aa5de9e9b6c648d19931fa1ae3ec2428d54f687804d9b364581f8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/20-2.svg",
+      "path": "assets/examples/20-2.svg",
+      "source_digest": "sha256:244e0c84827cb4fc900b773581b0aa842bc94818d97e18fbe242bca6f8566a13",
+      "snapshot_digest": "sha256:244e0c84827cb4fc900b773581b0aa842bc94818d97e18fbe242bca6f8566a13",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/20-3.svg",
+      "path": "assets/examples/20-3.svg",
+      "source_digest": "sha256:91e0b354059e5741ea68f984576d5ad9d2952fb98fc0816f48f99415e596f789",
+      "snapshot_digest": "sha256:91e0b354059e5741ea68f984576d5ad9d2952fb98fc0816f48f99415e596f789",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/21-1.svg",
+      "path": "assets/examples/21-1.svg",
+      "source_digest": "sha256:ee281ec6520e4104ff85357551cb04908220a7785792567955ecd8a4e9eff775",
+      "snapshot_digest": "sha256:ee281ec6520e4104ff85357551cb04908220a7785792567955ecd8a4e9eff775",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/21-2.svg",
+      "path": "assets/examples/21-2.svg",
+      "source_digest": "sha256:58e218fce31a2fdf9b1918523a6a1b2079e4e36a3f990eec95108a8271afa1cf",
+      "snapshot_digest": "sha256:58e218fce31a2fdf9b1918523a6a1b2079e4e36a3f990eec95108a8271afa1cf",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/21-3.svg",
+      "path": "assets/examples/21-3.svg",
+      "source_digest": "sha256:d4ba23ff5e1312772aafecc7d1489b2bb7eb475f867ead74bb0005e6396a181e",
+      "snapshot_digest": "sha256:d4ba23ff5e1312772aafecc7d1489b2bb7eb475f867ead74bb0005e6396a181e",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/22-1.svg",
+      "path": "assets/examples/22-1.svg",
+      "source_digest": "sha256:54c2fbb1ac5604c0d4b539f913a3fd3b9b4c90a712c8b32a8b5dfcbca96c238d",
+      "snapshot_digest": "sha256:54c2fbb1ac5604c0d4b539f913a3fd3b9b4c90a712c8b32a8b5dfcbca96c238d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/22-2.svg",
+      "path": "assets/examples/22-2.svg",
+      "source_digest": "sha256:1f11dd999f39b212e4e35a78cb9bece861fb40b3db47c09d77bbe333b9722cc8",
+      "snapshot_digest": "sha256:1f11dd999f39b212e4e35a78cb9bece861fb40b3db47c09d77bbe333b9722cc8",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/22-3.svg",
+      "path": "assets/examples/22-3.svg",
+      "source_digest": "sha256:c7157821db9c59d7e3cb39c589b37eb432378d2cc85089fbf026fea9adc598af",
+      "snapshot_digest": "sha256:c7157821db9c59d7e3cb39c589b37eb432378d2cc85089fbf026fea9adc598af",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/23-1.svg",
+      "path": "assets/examples/23-1.svg",
+      "source_digest": "sha256:175d2cf3f06d62e3ac2853619305cd6d1e0d24cf6b29544ce7c3486593281d07",
+      "snapshot_digest": "sha256:175d2cf3f06d62e3ac2853619305cd6d1e0d24cf6b29544ce7c3486593281d07",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/23-2.svg",
+      "path": "assets/examples/23-2.svg",
+      "source_digest": "sha256:20c0abde2f9568d21dd024b1312f5d5618ed2000bdafb1885c0ba3e2d55a1a70",
+      "snapshot_digest": "sha256:20c0abde2f9568d21dd024b1312f5d5618ed2000bdafb1885c0ba3e2d55a1a70",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/23-3.svg",
+      "path": "assets/examples/23-3.svg",
+      "source_digest": "sha256:609850e54ad3bc5a372bac2bac8801ba3972f4767ae32daf41e97dfa22feca1d",
+      "snapshot_digest": "sha256:609850e54ad3bc5a372bac2bac8801ba3972f4767ae32daf41e97dfa22feca1d",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/24-1.svg",
+      "path": "assets/examples/24-1.svg",
+      "source_digest": "sha256:b78c29d9f88d23e5c68ef2e20910e75bc7ce9993a72d2214a852d96201a2bf83",
+      "snapshot_digest": "sha256:b78c29d9f88d23e5c68ef2e20910e75bc7ce9993a72d2214a852d96201a2bf83",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/24-2.svg",
+      "path": "assets/examples/24-2.svg",
+      "source_digest": "sha256:d5a9a03bd11e043bdf6bbd034bcdee7cd1e0a28ebcfc374ece8194e69403680b",
+      "snapshot_digest": "sha256:d5a9a03bd11e043bdf6bbd034bcdee7cd1e0a28ebcfc374ece8194e69403680b",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    },
+    {
+      "source": "assets/examples/24-3.svg",
+      "path": "assets/examples/24-3.svg",
+      "source_digest": "sha256:655770be9a18e09a489fe9bc35905edb82b03c14e461ff44cffd77f5fbd0910c",
+      "snapshot_digest": "sha256:655770be9a18e09a489fe9bc35905edb82b03c14e461ff44cffd77f5fbd0910c",
+      "distribution_rights": "cleared",
+      "rights_evidence": "Publication approved for this project's original material under CC BY 4.0. See LICENSE.md for source attribution and exclusions."
+    }
+  ],
+  "views": [
+    {
+      "id": "01.1",
+      "title": "Direction rationale",
+      "mindset": "Strategy",
+      "audience": "CEO",
+      "reader_question": "Why are we taking this direction?",
+      "treatment": "Visual equation",
+      "construction": "Inputs express a qualitative contribution to an outcome. Use quantitative operators only with a real formula.",
+      "asset": "assets/examples/01-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First contributor",
+          "example_label": "Advance signup",
+          "example_note": "Invite guests to register before Maple Street Repair Fair; uptake is an illustrative assumption."
+        },
+        {
+          "number": 2,
+          "meaning": "Second contributor",
+          "example_label": "Ready QR codes",
+          "example_note": "Have a working QR code ready for each registered guest; verify in a rehearsal."
+        },
+        {
+          "number": 3,
+          "meaning": "Combined result",
+          "example_label": "Faster entry",
+          "example_note": "Compare opening queue minutes with a walk-up baseline; improvement is expected, not measured."
+        }
+      ]
+    },
+    {
+      "id": "01.2",
+      "title": "Option trade-offs",
+      "mindset": "Strategy",
+      "audience": "CEO",
+      "reader_question": "What changes if we pick the other direction?",
+      "treatment": "Side-by-side comparison",
+      "construction": "Read across alternatives and down to their implications. Use equal scope and criteria in both columns.",
+      "asset": "assets/examples/01-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First option",
+          "example_label": "Advance signup",
+          "example_note": "Prepare QR admission and the guest roster ahead of the fair."
+        },
+        {
+          "number": 2,
+          "meaning": "Second option",
+          "example_label": "Walk-up signup",
+          "example_note": "Register guests at the welcome desk as they arrive."
+        },
+        {
+          "number": 3,
+          "meaning": "First option's result",
+          "example_label": "Less door work",
+          "example_note": "Prepared records may reduce work at the door, but require advance setup."
+        },
+        {
+          "number": 4,
+          "meaning": "Second option's result",
+          "example_label": "Less prep work",
+          "example_note": "Walk-ups need less advance preparation but may wait longer during the rush."
+        }
+      ]
+    },
+    {
+      "id": "01.3",
+      "title": "Success conditions",
+      "mindset": "Strategy",
+      "audience": "CEO",
+      "reader_question": "What needs to be true for the decision to work?",
+      "treatment": "Conditions and outcome",
+      "construction": "Lines join evidence, prerequisites or drivers to a common claim. Say whether every condition is required.",
+      "asset": "assets/examples/01-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First prerequisite",
+          "example_label": "Staff ready",
+          "example_note": "Confirm volunteers can operate the welcome desk before doors open."
+        },
+        {
+          "number": 2,
+          "meaning": "Second prerequisite",
+          "example_label": "Roster tested",
+          "example_note": "Rehearse QR admission against the roster using sample entries."
+        },
+        {
+          "number": 3,
+          "meaning": "Third prerequisite",
+          "example_label": "Fallback staffed",
+          "example_note": "Assign a volunteer to the paper roster if QR admission fails."
+        },
+        {
+          "number": 4,
+          "meaning": "Dependent result",
+          "example_label": "Opening target",
+          "example_note": "Illustrative target: keep the opening queue under ten minutes; measure it on the day."
+        }
+      ]
+    },
+    {
+      "id": "02.1",
+      "title": "Audience priorities",
+      "mindset": "Strategy",
+      "audience": "CMO",
+      "reader_question": "Who should the offer serve first?",
+      "treatment": "Audience portraits",
+      "construction": "Circles identify people or groups. Each line pairs an audience with its own evidence or need.",
+      "asset": "assets/examples/02-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First audience",
+          "example_label": "First-time guests",
+          "example_note": "First-time guests may not know the Main Hall entrance; this is an illustrative assumption."
+        },
+        {
+          "number": 2,
+          "meaning": "Second audience",
+          "example_label": "Returning guests",
+          "example_note": "Returning guests may already know the venue and prefer a direct route."
+        },
+        {
+          "number": 3,
+          "meaning": "First audience's observation",
+          "example_label": "Need directions",
+          "example_note": "Show the Main Hall entrance and welcome desk in the invitation."
+        },
+        {
+          "number": 4,
+          "meaning": "Second audience's observation",
+          "example_label": "Need quick entry",
+          "example_note": "Keep a QR lane available for guests who arrive ready."
+        }
+      ]
+    },
+    {
+      "id": "02.2",
+      "title": "Positioning trade-offs",
+      "mindset": "Strategy",
+      "audience": "CMO",
+      "reader_question": "How does our promise compare with the alternatives?",
+      "treatment": "Two-axis map",
+      "construction": "Position encodes two criteria. The four placements are qualitative examples. Use measured coordinates only when you have comparable data.",
+      "asset": "assets/examples/02-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Horizontal criterion",
+          "example_label": "Guidance",
+          "example_note": "More guidance runs along the horizontal axis toward the right."
+        },
+        {
+          "number": 2,
+          "meaning": "Vertical criterion",
+          "example_label": "Speed",
+          "example_note": "Faster entry runs up the vertical axis."
+        },
+        {
+          "number": 3,
+          "meaning": "First point and its placement",
+          "example_label": "Walk-up desk",
+          "example_note": "A walk-up desk gives modest guidance but can slow during a rush."
+        },
+        {
+          "number": 4,
+          "meaning": "Second point and its placement",
+          "example_label": "Concierge",
+          "example_note": "A concierge gives strong personal guidance but takes more time."
+        },
+        {
+          "number": 5,
+          "meaning": "Third point and its placement",
+          "example_label": "QR express",
+          "example_note": "QR express favors speed with little individual guidance."
+        },
+        {
+          "number": 6,
+          "meaning": "Fourth point and its placement",
+          "example_label": "Guided signup",
+          "example_note": "Guided signup offers both advance directions and a prepared QR code."
+        }
+      ]
+    },
+    {
+      "id": "02.3",
+      "title": "Offer direction",
+      "mindset": "Strategy",
+      "audience": "CMO",
+      "reader_question": "What should we offer this audience?",
+      "treatment": "Audience, need and response",
+      "construction": "Read from the audience to its need and then the proposed response.",
+      "asset": "assets/examples/02-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Audience",
+          "example_label": "First-time guests",
+          "example_note": "Focus the offer on people attending the fair for the first time."
+        },
+        {
+          "number": 2,
+          "meaning": "Observed need",
+          "example_label": "Unclear arrival",
+          "example_note": "Assume some guests will be unsure which entrance to use; test this at signup."
+        },
+        {
+          "number": 3,
+          "meaning": "Response",
+          "example_label": "Welcome kit",
+          "example_note": "Send a short map, opening time, QR code, and paper-roster fallback instructions."
+        }
+      ]
+    },
+    {
+      "id": "03.1",
+      "title": "Financial trade-offs",
+      "mindset": "Strategy",
+      "audience": "CFO",
+      "reader_question": "Which option fits available resources?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/03-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "Staffed desk:8",
+          "example_note": "A staffed desk uses eight volunteer-hours in the same opening window."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "QR entry:4",
+          "example_note": "QR entry uses four volunteer-hours, assuming prepared codes and working devices."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "Hybrid:6",
+          "example_note": "A hybrid uses six volunteer-hours and retains paper-roster assistance."
+        }
+      ]
+    },
+    {
+      "id": "03.2",
+      "title": "Investment priorities",
+      "mindset": "Strategy",
+      "audience": "CFO",
+      "reader_question": "Which investments are needed for this outcome?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/03-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "Scanner:600",
+          "example_note": "Allow $600 for a scanner and supporting kit; this is an illustrative estimate."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "Training:300",
+          "example_note": "Allow $300 for volunteer training across the opening team."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "Signage:150",
+          "example_note": "Allow $150 for signs directing guests to the Main Hall welcome desk."
+        }
+      ]
+    },
+    {
+      "id": "03.3",
+      "title": "Financial scenarios",
+      "mindset": "Strategy",
+      "audience": "CFO",
+      "reader_question": "How would the result change under different assumptions?",
+      "treatment": "Scenario ranges",
+      "construction": "The span shows the bounds of a scenario. Use a common unit and explain scenario assumptions. Values are illustrative.",
+      "asset": "assets/examples/03-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First scenario and its range",
+          "example_label": "Low turnout:2–4",
+          "example_note": "Low turnout assumes a light opening rush and two to four staff-hours."
+        },
+        {
+          "number": 2,
+          "meaning": "Second scenario and its range",
+          "example_label": "Expected:4–7",
+          "example_note": "Expected turnout assumes a steady mix of first-time and returning guests and four to seven hours."
+        },
+        {
+          "number": 3,
+          "meaning": "Third scenario and its range",
+          "example_label": "High turnout:7–10",
+          "example_note": "High turnout assumes a sustained morning queue and seven to ten hours."
+        }
+      ]
+    },
+    {
+      "id": "04.1",
+      "title": "Opportunity landscape",
+      "mindset": "Strategy",
+      "audience": "CSO",
+      "reader_question": "Where could we act?",
+      "treatment": "Zone map",
+      "construction": "Boundaries group elements by place, ownership or coverage. Zone sizes are illustrative.",
+      "asset": "assets/examples/04-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First zone",
+          "example_label": "Online",
+          "example_note": "Online is the opportunity to explain arrival before the fair."
+        },
+        {
+          "number": 2,
+          "meaning": "Second zone",
+          "example_label": "At venue",
+          "example_note": "At the venue, signs and people can resolve remaining confusion."
+        },
+        {
+          "number": 3,
+          "meaning": "First item or observation",
+          "example_label": "Guided signup",
+          "example_note": "Guided signup can send a map and QR code before arrival."
+        },
+        {
+          "number": 4,
+          "meaning": "Second item or observation",
+          "example_label": "Welcome desk",
+          "example_note": "The Main Hall welcome desk can direct guests and use the paper roster."
+        }
+      ]
+    },
+    {
+      "id": "04.2",
+      "title": "Strategic positioning",
+      "mindset": "Strategy",
+      "audience": "CSO",
+      "reader_question": "Where do the alternatives sit against the same criteria?",
+      "treatment": "Two-axis map",
+      "construction": "Position encodes two criteria. The four placements are qualitative examples. Use measured coordinates only when you have comparable data.",
+      "asset": "assets/examples/04-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Horizontal criterion",
+          "example_label": "Reach",
+          "example_note": "Reach increases to the right; placements are illustrative judgments."
+        },
+        {
+          "number": 2,
+          "meaning": "Vertical criterion",
+          "example_label": "Control",
+          "example_note": "Control over the message increases upward."
+        },
+        {
+          "number": 3,
+          "meaning": "First point and its placement",
+          "example_label": "Venue partner",
+          "example_note": "The venue partner can share information, with shared control of the wording."
+        },
+        {
+          "number": 4,
+          "meaning": "Second point and its placement",
+          "example_label": "Local ads",
+          "example_note": "Local ads may reach new neighbors but offer less control over audience response."
+        },
+        {
+          "number": 5,
+          "meaning": "Third point and its placement",
+          "example_label": "Fair email",
+          "example_note": "Fair email gives direct control but only reaches the existing list."
+        },
+        {
+          "number": 6,
+          "meaning": "Fourth point and its placement",
+          "example_label": "Guest referral",
+          "example_note": "Guest referrals can reach new people but wording varies by sender."
+        }
+      ]
+    },
+    {
+      "id": "04.3",
+      "title": "Risk and exposure",
+      "mindset": "Strategy",
+      "audience": "CSO",
+      "reader_question": "Which exposures could affect our goal and where?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/04-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Exposed outcome",
+          "example_label": "Fair entry",
+          "example_note": "The goal is to keep Main Hall admission moving."
+        },
+        {
+          "number": 2,
+          "meaning": "First exposure",
+          "example_label": "Network outage",
+          "example_note": "A network outage could block QR checks; keep the paper roster at the desk."
+        },
+        {
+          "number": 3,
+          "meaning": "Second exposure",
+          "example_label": "Volunteer absence",
+          "example_note": "An absent volunteer could leave the welcome desk short; name a backup."
+        },
+        {
+          "number": 4,
+          "meaning": "Visible impact",
+          "example_label": "Opening queue",
+          "example_note": "A larger-than-expected opening queue can delay both new and returning guests."
+        }
+      ]
+    },
+    {
+      "id": "05.1",
+      "title": "Operating priorities",
+      "mindset": "Strategy",
+      "audience": "COO",
+      "reader_question": "What operating direction and milestones support the goal?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/05-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "Set target",
+          "example_note": "The event lead sets an illustrative queue target and measurement method."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "Recruit crew",
+          "example_note": "The volunteer lead fills the welcome desk and paper-roster backup roles."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "Run rehearsal",
+          "example_note": "The crew rehearses QR checks and the paper fallback."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "Open doors",
+          "example_note": "Open the Main Hall when the station is ready; dates are not yet specified."
+        }
+      ]
+    },
+    {
+      "id": "05.2",
+      "title": "Capacity trade-offs",
+      "mindset": "Strategy",
+      "audience": "COO",
+      "reader_question": "How much demand can each operating option handle?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/05-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "One desk:30",
+          "example_note": "One staffed desk handles an illustrative 30 guests per hour with two volunteers."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "Two desks:60",
+          "example_note": "Two desks handle an illustrative 60 guests per hour with four volunteers."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "QR plus desk:90",
+          "example_note": "QR plus desk handles an illustrative 90 guests per hour with four volunteers and prepared codes."
+        }
+      ]
+    },
+    {
+      "id": "05.3",
+      "title": "Transition roadmap",
+      "mindset": "Strategy",
+      "audience": "COO",
+      "reader_question": "What conditions let us move to the next stage?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/05-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "Staffed desk",
+          "example_note": "Start with the Main Hall welcome desk and a paper roster."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "Train team",
+          "example_note": "Train the same crew on QR checks and exception handling."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "Pass pilot",
+          "example_note": "Pilot one entrance; pass when scans and fallback work in a rehearsal."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "Expand entry",
+          "example_note": "Add Annex entry only after the lead reviews the pilot; otherwise remain at one entrance."
+        }
+      ]
+    },
+    {
+      "id": "06.1",
+      "title": "Direction and trade-offs",
+      "mindset": "Strategy",
+      "audience": "CTO",
+      "reader_question": "Which direction fits and why?",
+      "treatment": "Side-by-side comparison",
+      "construction": "Read across alternatives and down to their implications. Use equal scope and criteria in both columns.",
+      "asset": "assets/examples/06-1.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First option",
+          "example_label": "Paper roster",
+          "example_note": "The paper roster is available at the welcome desk without a network."
+        },
+        {
+          "number": 2,
+          "meaning": "Second option",
+          "example_label": "QR admission",
+          "example_note": "QR admission uses a code and a device to find a guest record."
+        },
+        {
+          "number": 3,
+          "meaning": "First option's result",
+          "example_label": "Works offline",
+          "example_note": "Paper supports a network outage but needs manual searches and later reconciliation."
+        },
+        {
+          "number": 4,
+          "meaning": "Second option's result",
+          "example_label": "Fast lookup",
+          "example_note": "QR lookup can be faster, subject to device readiness and roster access."
+        }
+      ]
+    },
+    {
+      "id": "06.2",
+      "title": "Capabilities and dependencies",
+      "mindset": "Strategy",
+      "audience": "CTO",
+      "reader_question": "What capabilities and prerequisites does the direction require?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/06-2.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Dependent outcome or part",
+          "example_label": "Fast admission",
+          "example_note": "The target capability is reliable admission during the morning rush."
+        },
+        {
+          "number": 2,
+          "meaning": "First dependency",
+          "example_label": "Roster access",
+          "example_note": "Make the current guest roster accessible to the welcome desk."
+        },
+        {
+          "number": 3,
+          "meaning": "Second dependency",
+          "example_label": "QR validation",
+          "example_note": "Match each QR code to the roster before admitting a guest."
+        },
+        {
+          "number": 4,
+          "meaning": "Third dependency",
+          "example_label": "Paper fallback",
+          "example_note": "Keep a current paper roster and a trained volunteer available if QR checks fail."
+        }
+      ]
+    },
+    {
+      "id": "06.3",
+      "title": "Transition roadmap",
+      "mindset": "Strategy",
+      "audience": "CTO",
+      "reader_question": "What evidence allows us to expand the pilot?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/06-3.svg",
+      "reference": "references/strategy.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "One door pilot",
+          "example_note": "Pilot QR admission at the Main Hall welcome desk with paper available."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "Review measures",
+          "example_note": "Review queue time, scan failures, and a demonstrated paper fallback."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "Approve rollout",
+          "example_note": "The event lead approves expansion if the illustrative ten-minute queue target and fallback check pass."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "Add entrances",
+          "example_note": "Add the Annex entrance only after approval; otherwise fix the failed check and repeat."
+        }
+      ]
+    },
+    {
+      "id": "07.1",
+      "title": "Outcome-to-capability overview",
+      "mindset": "Architecture",
+      "audience": "CEO",
+      "reader_question": "How does the overall setup support the outcome?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/07-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Dependent outcome or part",
+          "example_label": "Orderly arrival",
+          "example_note": "The fair aims to keep the morning opening rush moving for all guests."
+        },
+        {
+          "number": 2,
+          "meaning": "First dependency",
+          "example_label": "Welcome desk",
+          "example_note": "The Main Hall welcome desk directs first-time and returning guests."
+        },
+        {
+          "number": 3,
+          "meaning": "Second dependency",
+          "example_label": "QR check-in",
+          "example_note": "The desk checks a guest’s QR admission at the kiosk."
+        },
+        {
+          "number": 4,
+          "meaning": "Third dependency",
+          "example_label": "Paper roster",
+          "example_note": "The desk can check the paper roster if QR checking is unavailable."
+        }
+      ]
+    },
+    {
+      "id": "07.2",
+      "title": "Major system relationships",
+      "mindset": "Architecture",
+      "audience": "CEO",
+      "reader_question": "Which major parts depend on each other?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/07-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Focal part or outcome",
+          "example_label": "Welcome desk",
+          "example_note": "The Main Hall desk coordinates admission during the opening rush."
+        },
+        {
+          "number": 2,
+          "meaning": "First related part and its exchange",
+          "example_label": "QR check-in",
+          "example_note": "The desk uses the kiosk to check QR admission."
+        },
+        {
+          "number": 3,
+          "meaning": "Second related part and its exchange",
+          "example_label": "Paper roster",
+          "example_note": "The desk uses the printed roster when the QR service is unavailable."
+        },
+        {
+          "number": 4,
+          "meaning": "Third related part and its exchange",
+          "example_label": "Guest support",
+          "example_note": "The desk refers unmatched guests to support without blocking the line."
+        }
+      ]
+    },
+    {
+      "id": "07.3",
+      "title": "Structural choices",
+      "mindset": "Architecture",
+      "audience": "CEO",
+      "reader_question": "What does each arrangement enable?",
+      "treatment": "Side-by-side comparison",
+      "construction": "Read across alternatives and down to their implications. Use equal scope and criteria in both columns.",
+      "asset": "assets/examples/07-3.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First option",
+          "example_label": "One desk",
+          "example_note": "One Main Hall desk handles guests for both buildings."
+        },
+        {
+          "number": 2,
+          "meaning": "Second option",
+          "example_label": "Two desks",
+          "example_note": "A second desk at the Annex would add local admission help."
+        },
+        {
+          "number": 3,
+          "meaning": "First option's result",
+          "example_label": "Shared queue",
+          "example_note": "One shared queue makes staffing simpler but can grow during the rush."
+        },
+        {
+          "number": 4,
+          "meaning": "Second option's result",
+          "example_label": "Local access",
+          "example_note": "Two desks shorten access from each venue but require another trained volunteer."
+        }
+      ]
+    },
+    {
+      "id": "08.1",
+      "title": "Audience and channel relationships",
+      "mindset": "Architecture",
+      "audience": "CMO",
+      "reader_question": "How do people, messages and channels fit together?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/08-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Audience",
+          "example_label": "First-time guests",
+          "example_note": "First-time guests may need the entrance and admission steps explained."
+        },
+        {
+          "number": 2,
+          "meaning": "Message",
+          "example_label": "Welcome message",
+          "example_note": "The message says where to enter and that QR or roster check-in is available."
+        },
+        {
+          "number": 3,
+          "meaning": "First channel",
+          "example_label": "Email invite",
+          "example_note": "The email invitation carries the message before the event."
+        },
+        {
+          "number": 4,
+          "meaning": "Second channel",
+          "example_label": "Venue sign",
+          "example_note": "The Main Hall sign carries the same entrance guidance on arrival."
+        }
+      ]
+    },
+    {
+      "id": "08.2",
+      "title": "Campaign structure",
+      "mindset": "Architecture",
+      "audience": "CMO",
+      "reader_question": "How do the channels and assets fit together?",
+      "treatment": "Contained components",
+      "construction": "The boundary names the scope. Boxes are components and straight lines show relationships inside the scope.",
+      "asset": "assets/examples/08-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Containing system",
+          "example_label": "Fair welcome",
+          "example_note": "The campaign promise is a welcoming, straightforward arrival."
+        },
+        {
+          "number": 2,
+          "meaning": "First component",
+          "example_label": "Email channel",
+          "example_note": "The invitation email carries the entrance and check-in directions."
+        },
+        {
+          "number": 3,
+          "meaning": "Second component",
+          "example_label": "Venue signs",
+          "example_note": "The venue sign repeats the same essential arrival directions."
+        },
+        {
+          "number": 4,
+          "meaning": "Shared or supporting component",
+          "example_label": "Shared directions",
+          "example_note": "The shared directions name the Main Hall welcome desk and QR or roster check-in."
+        }
+      ]
+    },
+    {
+      "id": "08.3",
+      "title": "Experience touchpoints",
+      "mindset": "Architecture",
+      "audience": "CMO",
+      "reader_question": "At which points does this audience meet the service?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/08-3.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "Email invite",
+          "example_note": "The invitation gives the event time and location."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "Open ticket",
+          "example_note": "The guest opens the delivered QR admission ticket before arriving."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "Welcome desk",
+          "example_note": "At the Main Hall welcome desk, staff check the QR or paper roster."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "Follow-up",
+          "example_note": "The follow-up thanks the guest after the fair."
+        }
+      ]
+    },
+    {
+      "id": "09.1",
+      "title": "Cost structure",
+      "mindset": "Architecture",
+      "audience": "CFO",
+      "reader_question": "Where do costs sit across the system?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/09-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "Venue:900",
+          "example_note": "Sample venue cost is $900 for the fair; it includes the space allocated to entry."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "Staff:650",
+          "example_note": "Sample entry staffing cost is $650 for the same event."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "Supplies:250",
+          "example_note": "Sample entry supplies cost is $250, including printed signs and rosters."
+        }
+      ]
+    },
+    {
+      "id": "09.2",
+      "title": "Financial dependencies",
+      "mindset": "Architecture",
+      "audience": "CFO",
+      "reader_question": "Which costs depend on which parts of the setup?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/09-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Combined cost",
+          "example_label": "Entry cost",
+          "example_note": "This sample groups the cost of admission for one fair."
+        },
+        {
+          "number": 2,
+          "meaning": "First contributing cost",
+          "example_label": "Kiosk rental",
+          "example_note": "Kiosk rental is a fixed one-event charge under the sample agreement."
+        },
+        {
+          "number": 3,
+          "meaning": "Second contributing cost",
+          "example_label": "Staff hours",
+          "example_note": "Staff cost depends on paid hours and the hourly rate."
+        },
+        {
+          "number": 4,
+          "meaning": "Third contributing cost",
+          "example_label": "Paper roster",
+          "example_note": "The roster has a fixed printing cost for the planned copies."
+        }
+      ]
+    },
+    {
+      "id": "09.3",
+      "title": "Deployment cost comparison",
+      "mindset": "Architecture",
+      "audience": "CFO",
+      "reader_question": "How do expenses change between placement options?",
+      "treatment": "Paired bars",
+      "construction": "Solid and outlined bars show the two series on a shared zero. The values are illustrative. Compare equal categories, periods and units.",
+      "asset": "assets/examples/09-3.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its two values",
+          "example_label": "Kiosk:300–500",
+          "example_note": "Sample kiosk rental is $300 for one desk and $500 for two, for one fair."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its two values",
+          "example_label": "Staff:650–850",
+          "example_note": "Sample staffing is $650 for one desk and $850 for two, over the same event hours."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its two values",
+          "example_label": "Supplies:250–300",
+          "example_note": "Sample supplies are $250 for one desk and $300 for two, including printed rosters."
+        }
+      ]
+    },
+    {
+      "id": "10.1",
+      "title": "Capability landscape",
+      "mindset": "Architecture",
+      "audience": "CSO",
+      "reader_question": "Where do capabilities sit and who owns them?",
+      "treatment": "Zone map",
+      "construction": "Boundaries group elements by place, ownership or coverage. Zone sizes are illustrative.",
+      "asset": "assets/examples/10-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First zone",
+          "example_label": "Venue team",
+          "example_note": "The venue team controls access to the Main Hall entrance."
+        },
+        {
+          "number": 2,
+          "meaning": "Second zone",
+          "example_label": "Fair team",
+          "example_note": "The fair team runs admission for the event."
+        },
+        {
+          "number": 3,
+          "meaning": "First item or observation",
+          "example_label": "Door access",
+          "example_note": "The venue team opens and maintains the entrance for the fair."
+        },
+        {
+          "number": 4,
+          "meaning": "Second item or observation",
+          "example_label": "Guest check-in",
+          "example_note": "The fair team staffs the welcome desk and checks QR tickets or the roster."
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "Ecosystem relationships",
+      "mindset": "Architecture",
+      "audience": "CSO",
+      "reader_question": "Which partners, owners or groups depend on each other?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/10-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Focal part or outcome",
+          "example_label": "Fair team",
+          "example_note": "The fair team coordinates the Main Hall welcome desk."
+        },
+        {
+          "number": 2,
+          "meaning": "First related part and its exchange",
+          "example_label": "Venue owner",
+          "example_note": "The venue owner provides access to the Main Hall and Annex."
+        },
+        {
+          "number": 3,
+          "meaning": "Second related part and its exchange",
+          "example_label": "Ticket partner",
+          "example_note": "The ticket partner provides QR tickets and the guest roster to the fair team."
+        },
+        {
+          "number": 4,
+          "meaning": "Third related part and its exchange",
+          "example_label": "Volunteer team",
+          "example_note": "The volunteer team staffs the desk and handles the opening rush."
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "Deployment footprint",
+      "mindset": "Architecture",
+      "audience": "CSO",
+      "reader_question": "Where are the capabilities actually present?",
+      "treatment": "Zone map",
+      "construction": "Boundaries group elements by place, ownership or coverage. Zone sizes are illustrative.",
+      "asset": "assets/examples/10-3.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First zone",
+          "example_label": "Main Hall",
+          "example_note": "The Main Hall holds the event’s staffed entry point."
+        },
+        {
+          "number": 2,
+          "meaning": "Second zone",
+          "example_label": "Annex",
+          "example_note": "The Annex holds additional repair activity; its own admission desk is not assumed."
+        },
+        {
+          "number": 3,
+          "meaning": "First item or observation",
+          "example_label": "Welcome desk",
+          "example_note": "The Main Hall welcome desk checks QR admission and keeps the paper roster."
+        },
+        {
+          "number": 4,
+          "meaning": "Second item or observation",
+          "example_label": "Repair tables",
+          "example_note": "The Annex repair tables serve guests after they enter."
+        }
+      ]
+    },
+    {
+      "id": "11.1",
+      "title": "Operating layout",
+      "mindset": "Architecture",
+      "audience": "COO",
+      "reader_question": "How are resources and activities arranged?",
+      "treatment": "Zone map",
+      "construction": "Boundaries group elements by place, ownership or coverage. Zone sizes are illustrative.",
+      "asset": "assets/examples/11-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First zone",
+          "example_label": "Hall entrance",
+          "example_note": "The entrance area holds the opening queue."
+        },
+        {
+          "number": 2,
+          "meaning": "Second zone",
+          "example_label": "Hall lobby",
+          "example_note": "The lobby contains the check-in point."
+        },
+        {
+          "number": 3,
+          "meaning": "First item or observation",
+          "example_label": "Queue rails",
+          "example_note": "Queue rails keep arriving guests together during the morning rush."
+        },
+        {
+          "number": 4,
+          "meaning": "Second item or observation",
+          "example_label": "Welcome desk",
+          "example_note": "The welcome desk has the kiosk and paper roster for admission."
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "title": "Service relationships",
+      "mindset": "Architecture",
+      "audience": "COO",
+      "reader_question": "Which stations or services rely on each other?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/11-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Focal part or outcome",
+          "example_label": "Welcome desk",
+          "example_note": "The Main Hall welcome desk receives arriving guests."
+        },
+        {
+          "number": 2,
+          "meaning": "First related part and its exchange",
+          "example_label": "QR service",
+          "example_note": "The QR service supplies ticket checks; staff use the paper roster if it is unavailable."
+        },
+        {
+          "number": 3,
+          "meaning": "Second related part and its exchange",
+          "example_label": "Volunteer lead",
+          "example_note": "The volunteer lead supplies desk coverage; a staffing gap slows the queue."
+        },
+        {
+          "number": 4,
+          "meaning": "Third related part and its exchange",
+          "example_label": "Guest support",
+          "example_note": "Guest support takes unmatched cases; without it the desk must pause to resolve them."
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "Process interaction",
+      "mindset": "Architecture",
+      "audience": "COO",
+      "reader_question": "Where do operating processes meet or share resources?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/11-3.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First process",
+          "example_label": "Admission",
+          "example_note": "The admission volunteer checks tickets at the welcome desk."
+        },
+        {
+          "number": 2,
+          "meaning": "Second process",
+          "example_label": "Guest support",
+          "example_note": "The support volunteer handles cases needing a closer check."
+        },
+        {
+          "number": 3,
+          "meaning": "Shared-resource event",
+          "example_label": "Flag mismatch",
+          "example_note": "When a ticket or name cannot be matched, admission flags the guest and the issue."
+        },
+        {
+          "number": 4,
+          "meaning": "Receiving action",
+          "example_label": "Accept case",
+          "example_note": "Support accepts the case and checks the roster; acknowledgment transfers ownership."
+        }
+      ]
+    },
+    {
+      "id": "12.1",
+      "title": "Physical architecture",
+      "mindset": "Architecture",
+      "audience": "CTO",
+      "reader_question": "Where does it physically connect?",
+      "treatment": "Physical topology",
+      "construction": "Squares are physical equipment and straight lines represent physical attachments. A label or dash may distinguish a verified wireless link.",
+      "asset": "assets/examples/12-1.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Upstream connection",
+          "example_label": "Internet line",
+          "example_note": "The sample internet line physically connects to the Hall router."
+        },
+        {
+          "number": 2,
+          "meaning": "First linked part",
+          "example_label": "Hall router",
+          "example_note": "The router has separate wired links to the access point and the desk switch; port numbers are unspecified."
+        },
+        {
+          "number": 3,
+          "meaning": "Second linked part",
+          "example_label": "Access point",
+          "example_note": "The access point is wired to the router; no client wireless link is shown."
+        },
+        {
+          "number": 4,
+          "meaning": "Third linked part",
+          "example_label": "Desk switch",
+          "example_note": "The desk switch is wired to the router and kiosk."
+        },
+        {
+          "number": 5,
+          "meaning": "Endpoint equipment",
+          "example_label": "Check-in kiosk",
+          "example_note": "The check-in kiosk is wired to the desk switch at the welcome desk."
+        }
+      ]
+    },
+    {
+      "id": "12.2",
+      "title": "Logical architecture",
+      "mindset": "Architecture",
+      "audience": "CTO",
+      "reader_question": "How do the parts interact or behave?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/12-2.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Focal part or outcome",
+          "example_label": "Admission check",
+          "example_note": "The admission check receives a QR ticket and consults the guest roster."
+        },
+        {
+          "number": 2,
+          "meaning": "First related part and its exchange",
+          "example_label": "QR ticket",
+          "example_note": "The QR ticket supplies the guest’s admission identifier to the check."
+        },
+        {
+          "number": 3,
+          "meaning": "Second related part and its exchange",
+          "example_label": "Guest roster",
+          "example_note": "The roster supplies the record used to match that identifier; staff also keep a paper copy as fallback."
+        },
+        {
+          "number": 4,
+          "meaning": "Third related part and its exchange",
+          "example_label": "Check result",
+          "example_note": "The check returns a result that tells the desk whether to admit the guest or review the exception."
+        }
+      ]
+    },
+    {
+      "id": "12.2",
+      "title": "Logical architecture",
+      "mindset": "Architecture",
+      "audience": "CTO",
+      "reader_question": "How do the parts interact or behave?",
+      "treatment": "Decision flow",
+      "construction": "The first step leads to a diamond. Yes and No label the conditions for each branch.",
+      "asset": "assets/examples/12-2-behavior.svg",
+      "reference": "references/architecture.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting state or event",
+          "example_label": "Scan QR",
+          "example_note": "The desk scans the guest’s QR ticket."
+        },
+        {
+          "number": 2,
+          "meaning": "Condition to evaluate",
+          "example_label": "Valid ticket?",
+          "example_note": "The check asks whether the ticket matches a valid admission record."
+        },
+        {
+          "number": 3,
+          "meaning": "Outcome if true",
+          "example_label": "Admit guest",
+          "example_note": "Yes: admit the guest to the fair."
+        },
+        {
+          "number": 4,
+          "meaning": "Outcome if false",
+          "example_label": "Review case",
+          "example_note": "No: review the case, using the paper roster if QR checking is unavailable."
+        }
+      ]
+    },
+    {
+      "id": "13.1",
+      "title": "Investment-to-result",
+      "mindset": "Engineering",
+      "audience": "CEO",
+      "reader_question": "Why is this specific change worth doing?",
+      "treatment": "Visual equation",
+      "construction": "Inputs express a qualitative contribution to an outcome. Use quantitative operators only with a real formula.",
+      "asset": "assets/examples/13-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First contributor",
+          "example_label": "QR lookup",
+          "example_note": "A local QR-pattern lookup replaces a manual roster search at the Main Hall welcome desk."
+        },
+        {
+          "number": 2,
+          "meaning": "Second contributor",
+          "example_label": "Train crew",
+          "example_note": "Two volunteers receive one hour of training; allow $60 in labor for the illustrative plan."
+        },
+        {
+          "number": 3,
+          "meaning": "Combined result",
+          "example_label": "Shorter queue",
+          "example_note": "The 12-minute baseline and 6-minute target are illustrative; time 30 arrivals during the opening rush before claiming the gain."
+        }
+      ]
+    },
+    {
+      "id": "13.2",
+      "title": "Solution choices",
+      "mindset": "Engineering",
+      "audience": "CEO",
+      "reader_question": "Which design option best supports the intended result?",
+      "treatment": "Side-by-side comparison",
+      "construction": "Read across alternatives and down to their implications. Use equal scope and criteria in both columns.",
+      "asset": "assets/examples/13-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First option",
+          "example_label": "Local lookup",
+          "example_note": "Local validation uses a roster loaded onto the welcome desk device."
+        },
+        {
+          "number": 2,
+          "meaning": "Second option",
+          "example_label": "Hosted lookup",
+          "example_note": "Hosted validation checks the current roster over the venue connection."
+        },
+        {
+          "number": 3,
+          "meaning": "First option's result",
+          "example_label": "Works offline",
+          "example_note": "Local lookup can continue during an outage, but the loaded roster may be stale."
+        },
+        {
+          "number": 4,
+          "meaning": "Second option's result",
+          "example_label": "Central updates",
+          "example_note": "Hosted changes reach both halls more readily, but the morning desk needs the paper roster when the network fails."
+        }
+      ]
+    },
+    {
+      "id": "13.3",
+      "title": "Delivery confidence",
+      "mindset": "Engineering",
+      "audience": "CEO",
+      "reader_question": "What evidence supports confidence in this delivery?",
+      "treatment": "Conditions and outcome",
+      "construction": "Lines join evidence, prerequisites or drivers to a common claim. Say whether every condition is required.",
+      "asset": "assets/examples/13-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First prerequisite",
+          "example_label": "Rush rehearsal",
+          "example_note": "Illustrative rehearsal: 30 guests pass the desk in 20 minutes; repeat the timed check before release."
+        },
+        {
+          "number": 2,
+          "meaning": "Second prerequisite",
+          "example_label": "Roster fallback",
+          "example_note": "The paper roster contains the same 30 test names and can be found without the network; verify before opening."
+        },
+        {
+          "number": 3,
+          "meaning": "Third prerequisite",
+          "example_label": "Crew practice",
+          "example_note": "Both opening volunteers practice a valid scan and a paper lookup; attendance is still to be confirmed."
+        },
+        {
+          "number": 4,
+          "meaning": "Dependent result",
+          "example_label": "Ready to open",
+          "example_note": "Release remains open until the lead records all three checks as passed; the example describes planned evidence, not completed tests."
+        }
+      ]
+    },
+    {
+      "id": "14.1",
+      "title": "Message design",
+      "mindset": "Engineering",
+      "audience": "CMO",
+      "reader_question": "How should we make or test this message?",
+      "treatment": "Audience, need and response",
+      "construction": "Read from the audience to its need and then the proposed response.",
+      "asset": "assets/examples/14-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Audience",
+          "example_label": "First-time guest",
+          "example_note": "First-time guests may not recognize the entrance used by returning guests."
+        },
+        {
+          "number": 2,
+          "meaning": "Observed need",
+          "example_label": "Find Main Hall",
+          "example_note": "The message should lead them from the street entrance to the welcome desk, with the Annex named as a separate destination."
+        },
+        {
+          "number": 3,
+          "meaning": "Response",
+          "example_label": "Send arrival map",
+          "example_note": "Include a simple labeled map in the arrival email; test it with five first-time readers and ask each to point to the desk."
+        }
+      ]
+    },
+    {
+      "id": "14.2",
+      "title": "Creative requirements",
+      "mindset": "Engineering",
+      "audience": "CMO",
+      "reader_question": "What details must the asset contain?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/14-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Dependent outcome or part",
+          "example_label": "Arrival email",
+          "example_note": "The email is the single pre-arrival asset for both first-time and returning guests."
+        },
+        {
+          "number": 2,
+          "meaning": "First dependency",
+          "example_label": "Entrance route",
+          "example_note": "Required: name the Main Hall entrance and point to the welcome desk; review the route against the venue plan."
+        },
+        {
+          "number": 3,
+          "meaning": "Second dependency",
+          "example_label": "Opening time",
+          "example_note": "Required: give the illustrative 9:00 a.m. opening and ask the event lead to confirm it before sending."
+        },
+        {
+          "number": 4,
+          "meaning": "Third dependency",
+          "example_label": "Access link",
+          "example_note": "Required: link to step-free access directions; check the link and route with the venue."
+        }
+      ]
+    },
+    {
+      "id": "14.3",
+      "title": "Experiment design",
+      "mindset": "Engineering",
+      "audience": "CMO",
+      "reader_question": "What are we testing and how will we compare the results?",
+      "treatment": "Side-by-side comparison",
+      "construction": "Read across alternatives and down to their implications. Use equal scope and criteria in both columns.",
+      "asset": "assets/examples/14-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First option",
+          "example_label": "Map on page",
+          "example_note": "Control: send an email linking to the arrival map on the event page."
+        },
+        {
+          "number": 2,
+          "meaning": "Second option",
+          "example_label": "Map in email",
+          "example_note": "Variant: embed the same map in the email while retaining the same link."
+        },
+        {
+          "number": 3,
+          "meaning": "First option's result",
+          "example_label": "Correct arrivals",
+          "example_note": "For the control, record the share of first-time guests who find the Main Hall desk without directions during the first hour."
+        },
+        {
+          "number": 4,
+          "meaning": "Second option's result",
+          "example_label": "Correct arrivals",
+          "example_note": "Use the same measure and first-hour window for the variant; assign comparable guests to each version and report counts as well as percentages."
+        }
+      ]
+    },
+    {
+      "id": "15.1",
+      "title": "Build cost breakdown",
+      "mindset": "Engineering",
+      "audience": "CFO",
+      "reader_question": "What does it take to deliver this change?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/15-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "Labor:600",
+          "example_note": "Estimate $600 for setup labor, excluding the separate testing time."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "Equipment:400",
+          "example_note": "Estimate $400 for the scanner, stand, and supplies; no quote is assumed."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "Testing:200",
+          "example_note": "Estimate $200 for a separate test session; the three nonoverlapping buckets sum to $1,200."
+        }
+      ]
+    },
+    {
+      "id": "15.2",
+      "title": "Unit-cost drivers",
+      "mindset": "Engineering",
+      "audience": "CFO",
+      "reader_question": "Which factors drive the cost of one unit?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/15-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Measured unit cost",
+          "example_label": "Cost per guest",
+          "example_note": "Illustrative formula: $400 fixed setup divided by guests, plus labor minutes per guest times $0.50 per minute."
+        },
+        {
+          "number": 2,
+          "meaning": "First driver",
+          "example_label": "Labor minutes",
+          "example_note": "At two labor minutes per guest, the variable labor cost is $1.00 per guest."
+        },
+        {
+          "number": 3,
+          "meaning": "Second driver",
+          "example_label": "Scan retries",
+          "example_note": "Assume one retry in ten adds one minute; this adds $0.05 per guest on average."
+        },
+        {
+          "number": 4,
+          "meaning": "Third driver",
+          "example_label": "Guest volume",
+          "example_note": "At 200 guests, fixed setup adds $2.00 each; the illustrative total is $3.05 per guest."
+        }
+      ]
+    },
+    {
+      "id": "15.3",
+      "title": "Implementation variance",
+      "mindset": "Engineering",
+      "audience": "CFO",
+      "reader_question": "How does build spending compare with the estimate?",
+      "treatment": "Paired bars",
+      "construction": "Solid and outlined bars show the two series on a shared zero. The values are illustrative. Compare equal categories, periods and units.",
+      "asset": "assets/examples/15-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its two values",
+          "example_label": "Equipment:600–700",
+          "example_note": "Equipment was estimated at $600 and recorded at $700 for the same station build; the reason is unverified."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its two values",
+          "example_label": "Setup:400–300",
+          "example_note": "Setup was estimated at $400 and recorded at $300; the reason for the saving is unverified."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its two values",
+          "example_label": "Testing:300–500",
+          "example_note": "Testing was estimated at $300 and recorded at $500; the cause of the $200 difference is unverified."
+        }
+      ]
+    },
+    {
+      "id": "16.1",
+      "title": "Initiative-to-capability map",
+      "mindset": "Engineering",
+      "audience": "CSO",
+      "reader_question": "Which changes create the capabilities we need?",
+      "treatment": "Work-to-capability map",
+      "construction": "The bands distinguish what the team changes from what the change makes possible. A line records that contribution.",
+      "asset": "assets/examples/16-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Work group",
+          "example_label": "Build work",
+          "example_note": "The build work is one initiative for the Main Hall opening desk."
+        },
+        {
+          "number": 2,
+          "meaning": "Capability group",
+          "example_label": "Capabilities",
+          "example_note": "The capability is a repeatable way to check a guest against the local list."
+        },
+        {
+          "number": 3,
+          "meaning": "Work item",
+          "example_label": "Load QR roster",
+          "example_note": "Import the sample roster and test its QR identifiers on the desk device."
+        },
+        {
+          "number": 4,
+          "meaning": "Enabled capability",
+          "example_label": "Verify arrivals",
+          "example_note": "The desk can compare a presented identifier with the loaded list; an actual queue reduction still needs measurement."
+        }
+      ]
+    },
+    {
+      "id": "16.2",
+      "title": "Solution options landscape",
+      "mindset": "Engineering",
+      "audience": "CSO",
+      "reader_question": "Which design best balances fit and effort for this capability?",
+      "treatment": "Two-axis map",
+      "construction": "Position encodes two criteria. The four placements are qualitative examples. Use measured coordinates only when you have comparable data.",
+      "asset": "assets/examples/16-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Horizontal criterion",
+          "example_label": "Effort",
+          "example_note": "Effort increases left to right, based on a provisional estimate of build and setup work."
+        },
+        {
+          "number": 2,
+          "meaning": "Vertical criterion",
+          "example_label": "Design fit",
+          "example_note": "Design fit increases bottom to top, judged by speed at the opening rush and ability to work offline."
+        },
+        {
+          "number": 3,
+          "meaning": "First point and its placement",
+          "example_label": "Paper roster",
+          "example_note": "Paper roster: low effort, lower fit; it works offline but takes longer to search during the opening rush."
+        },
+        {
+          "number": 4,
+          "meaning": "Second point and its placement",
+          "example_label": "Hosted app",
+          "example_note": "Hosted app: higher effort, moderate fit; shared updates help both halls but the network remains a dependency."
+        },
+        {
+          "number": 5,
+          "meaning": "Third point and its placement",
+          "example_label": "Tablet form",
+          "example_note": "Tablet form: moderate effort and moderate fit; manual name entry reduces paper handling but adds typing at the desk."
+        },
+        {
+          "number": 6,
+          "meaning": "Fourth point and its placement",
+          "example_label": "Offline scan",
+          "example_note": "Offline scanner: higher effort and higher fit; QR lookup supports the rush without a live connection, with paper as fallback. Both axes and positions are provisional design judgments."
+        }
+      ]
+    },
+    {
+      "id": "16.3",
+      "title": "Delivery dependencies",
+      "mindset": "Engineering",
+      "audience": "CSO",
+      "reader_question": "What work must precede the next initiative?",
+      "treatment": "Conditions and outcome",
+      "construction": "Lines join evidence, prerequisites or drivers to a common claim. Say whether every condition is required.",
+      "asset": "assets/examples/16-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First gating condition",
+          "example_label": "Roster loaded",
+          "example_note": "Load the 30-name test roster and match its version to the paper fallback."
+        },
+        {
+          "number": 2,
+          "meaning": "Second gating condition",
+          "example_label": "Devices ready",
+          "example_note": "Charge the scanner and tablet and complete a sample scan."
+        },
+        {
+          "number": 3,
+          "meaning": "Third gating condition",
+          "example_label": "Crew trained",
+          "example_note": "Have both opening volunteers demonstrate scan and paper lookup."
+        },
+        {
+          "number": 4,
+          "meaning": "Dependent start decision",
+          "example_label": "Start pilot",
+          "example_note": "The lead starts the pilot only after recording all three prerequisites; none of these example checks is yet claimed complete."
+        }
+      ]
+    },
+    {
+      "id": "17.1",
+      "title": "Procedure design",
+      "mindset": "Engineering",
+      "audience": "COO",
+      "reader_question": "How should the operator perform and verify the procedure?",
+      "treatment": "Step flow",
+      "construction": "Lines join consecutive steps. Numbers guide the reading order. Include a branch if it changes the next action.",
+      "asset": "assets/examples/17-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting action",
+          "example_label": "Set up desk",
+          "example_note": "Place the scanner, tablet, and paper roster at the Main Hall welcome desk."
+        },
+        {
+          "number": 2,
+          "meaning": "Next action",
+          "example_label": "Load roster",
+          "example_note": "Load the current local roster and put the matching paper copy within reach."
+        },
+        {
+          "number": 3,
+          "meaning": "Follow-up action or check",
+          "example_label": "Test both paths",
+          "example_note": "Scan a test QR pattern and find the same name on paper; if either fails, fix it and repeat both checks."
+        },
+        {
+          "number": 4,
+          "meaning": "Finished action or result",
+          "example_label": "Open desk",
+          "example_note": "The lead opens the desk only after both checks pass; otherwise use a verified paper-only process and report the device fault."
+        }
+      ]
+    },
+    {
+      "id": "17.2",
+      "title": "Resource requirements",
+      "mindset": "Engineering",
+      "audience": "COO",
+      "reader_question": "Which materials, people or equipment does the procedure require?",
+      "treatment": "Dependency tree",
+      "construction": "Connections link a parent capability, cost or asset to supporting parts. Use peers at matching depth.",
+      "asset": "assets/examples/17-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Dependent outcome or part",
+          "example_label": "Welcome desk",
+          "example_note": "Place the opening kit at the Main Hall welcome desk before the morning rush."
+        },
+        {
+          "number": 2,
+          "meaning": "First dependency",
+          "example_label": "Two volunteers",
+          "example_note": "Assign one volunteer to scanning and one to help exceptions; a trained substitute may cover either role."
+        },
+        {
+          "number": 3,
+          "meaning": "Second dependency",
+          "example_label": "Scanner kit",
+          "example_note": "Provide one charged tablet, one scanner, and a stable stand; keep a charger nearby."
+        },
+        {
+          "number": 4,
+          "meaning": "Third dependency",
+          "example_label": "Paper roster",
+          "example_note": "Provide one dated, legible roster matching the loaded version; replace any outdated copy."
+        }
+      ]
+    },
+    {
+      "id": "17.3",
+      "title": "Implementation sequence",
+      "mindset": "Engineering",
+      "audience": "COO",
+      "reader_question": "What must be prepared or checked first?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/17-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "Prepare roster",
+          "example_note": "Export and print the current roster; this can proceed while devices charge."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "Charge devices",
+          "example_note": "Charge the tablet and scanner in parallel with roster preparation."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "Check access",
+          "example_note": "After both are ready, test a scan and confirm the printed roster is available at the desk."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "Hand over desk",
+          "example_note": "The setup lead hands the station to the opening lead only after the access check passes."
+        }
+      ]
+    },
+    {
+      "id": "18.1",
+      "title": "Design detail",
+      "mindset": "Engineering",
+      "audience": "CTO",
+      "reader_question": "How is this part designed, connected, or made?",
+      "treatment": "Contained components",
+      "construction": "The boundary names the scope. Boxes are components and straight lines show relationships inside the scope.",
+      "asset": "assets/examples/18-1.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Containing system",
+          "example_label": "Desk kiosk",
+          "example_note": "The kiosk boundary contains the scanner client, lookup service, and local roster on the desk device."
+        },
+        {
+          "number": 2,
+          "meaning": "First component",
+          "example_label": "QR scanner",
+          "example_note": "The scanner reads a QR-pattern identifier and passes it to the local lookup service."
+        },
+        {
+          "number": 3,
+          "meaning": "Second component",
+          "example_label": "Roster lookup",
+          "example_note": "The lookup service compares the identifier with the roster and returns a decision to the kiosk screen."
+        },
+        {
+          "number": 4,
+          "meaning": "Shared or supporting component",
+          "example_label": "Local roster",
+          "example_note": "The local roster is loaded before opening; roster preparation happens outside the kiosk boundary, with paper as a separate fallback."
+        }
+      ]
+    },
+    {
+      "id": "18.2",
+      "title": "Interfaces and contracts",
+      "mindset": "Engineering",
+      "audience": "CTO",
+      "reader_question": "What must one part send, return or guarantee?",
+      "treatment": "Interface exchange",
+      "construction": "The two columns are endpoints. The request and reply lines carry named information and identify the sender.",
+      "asset": "assets/examples/18-2.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Requesting endpoint",
+          "example_label": "Scanner client",
+          "example_note": "The client reads a QR-pattern identifier and displays the returned status to the volunteer."
+        },
+        {
+          "number": 2,
+          "meaning": "Responding endpoint",
+          "example_label": "Lookup service",
+          "example_note": "The local service checks the loaded roster and responds to each valid request; unavailable service triggers paper lookup."
+        },
+        {
+          "number": 3,
+          "meaning": "Request and its meaning",
+          "example_label": "Guest ID",
+          "example_note": "Request: one nonempty guest ID from the scanned pattern; malformed or missing IDs return an error."
+        },
+        {
+          "number": 4,
+          "meaning": "Response and its meaning",
+          "example_label": "Match status",
+          "example_note": "Response: matched, not found, or error; an error never counts as admission and the volunteer uses the paper roster."
+        }
+      ]
+    },
+    {
+      "id": "18.3",
+      "title": "Build sequence",
+      "mindset": "Engineering",
+      "audience": "CTO",
+      "reader_question": "What should be assembled or verified first?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/18-3.svg",
+      "reference": "references/engineering.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Prepare first part",
+          "example_label": "Connect scanner",
+          "example_note": "Connect the scanner to the tablet and confirm a test pattern appears in the client."
+        },
+        {
+          "number": 2,
+          "meaning": "Prepare its dependency",
+          "example_label": "Load roster",
+          "example_note": "Load the dated roster and compare its version with the paper copy."
+        },
+        {
+          "number": 3,
+          "meaning": "Verify the assembled paths",
+          "example_label": "Test both paths",
+          "example_note": "Scan a known test ID and find the same guest on paper; confirm an unknown ID is not matched."
+        },
+        {
+          "number": 4,
+          "meaning": "Release or hold",
+          "example_label": "Release desk",
+          "example_note": "Release the station after all checks pass; stop and correct any failed mandatory check before repeating the test."
+        }
+      ]
+    },
+    {
+      "id": "19.1",
+      "title": "Operating outcome drivers",
+      "mindset": "Operations",
+      "audience": "CEO",
+      "reader_question": "What keeps the desired outcome working?",
+      "treatment": "Conditions and outcome",
+      "construction": "Lines join evidence, prerequisites or drivers to a common claim. Say whether every condition is required.",
+      "asset": "assets/examples/19-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First prerequisite",
+          "example_label": "Two greeters",
+          "example_note": "One greeter scans tickets and one keeps the line moving."
+        },
+        {
+          "number": 2,
+          "meaning": "Second prerequisite",
+          "example_label": "Charged tablets",
+          "example_note": "Both tablets pass a scan test and have enough charge for opening."
+        },
+        {
+          "number": 3,
+          "meaning": "Third prerequisite",
+          "example_label": "Current roster",
+          "example_note": "The welcome desk checks the printed roster against the morning registration snapshot."
+        },
+        {
+          "number": 4,
+          "meaning": "Dependent result",
+          "example_label": "Queue under 6 min",
+          "example_note": "The duty lead samples wait time every ten minutes until the opening rush eases."
+        }
+      ]
+    },
+    {
+      "id": "19.2",
+      "title": "Accountability and handoffs",
+      "mindset": "Operations",
+      "audience": "CEO",
+      "reader_question": "Who owns the activity or the handoff?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/19-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First owner or lane",
+          "example_label": "Door lead",
+          "example_note": "The door lead owns the line and records the guest’s ticket reference only."
+        },
+        {
+          "number": 2,
+          "meaning": "Receiving owner or lane",
+          "example_label": "Guest support",
+          "example_note": "Guest support owns the exception once the handoff is accepted."
+        },
+        {
+          "number": 3,
+          "meaning": "Trigger or handoff action",
+          "example_label": "Flag guest case",
+          "example_note": "The door lead sends the reference, the scan result and the reason for the referral."
+        },
+        {
+          "number": 4,
+          "meaning": "Receipt or follow-up",
+          "example_label": "Accept case",
+          "example_note": "Guest support confirms receipt and tells the door lead where to send the guest."
+        }
+      ]
+    },
+    {
+      "id": "19.3",
+      "title": "Response and continuity",
+      "mindset": "Operations",
+      "audience": "CEO",
+      "reader_question": "What keeps the outcome working when service is interrupted?",
+      "treatment": "Decision flow",
+      "construction": "The first step leads to a diamond. Yes and No label the conditions for each branch.",
+      "asset": "assets/examples/19-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting state or event",
+          "example_label": "Scanner offline",
+          "example_note": "The door lead calls the fallback when both available scans fail."
+        },
+        {
+          "number": 2,
+          "meaning": "Condition to evaluate",
+          "example_label": "Roster ready?",
+          "example_note": "Check that the printed roster is current and a staff member can track admissions."
+        },
+        {
+          "number": 3,
+          "meaning": "Outcome if true",
+          "example_label": "Use paper roster",
+          "example_note": "Move one greeter to paper check-in and record entries for reconciliation."
+        },
+        {
+          "number": 4,
+          "meaning": "Outcome if false",
+          "example_label": "Pause new entry",
+          "example_note": "Tell waiting guests that entry is paused and call the duty lead."
+        }
+      ]
+    },
+    {
+      "id": "20.1",
+      "title": "Campaign workflow",
+      "mindset": "Operations",
+      "audience": "CMO",
+      "reader_question": "What happens after people receive the message?",
+      "treatment": "Step flow",
+      "construction": "Lines join consecutive steps. Numbers guide the reading order. Include a branch if it changes the next action.",
+      "asset": "assets/examples/20-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting action",
+          "example_label": "Read invite",
+          "example_note": "First-time guests see the repair-session offer and the booking link."
+        },
+        {
+          "number": 2,
+          "meaning": "Next action",
+          "example_label": "Open signup",
+          "example_note": "The signup page shows available times and accessible-entry information."
+        },
+        {
+          "number": 3,
+          "meaning": "Follow-up action or check",
+          "example_label": "Reserve a slot",
+          "example_note": "The guest picks one time and receives a confirmation."
+        },
+        {
+          "number": 4,
+          "meaning": "Finished action or result",
+          "example_label": "Get door guide",
+          "example_note": "The email names the Main Hall door and explains what to bring."
+        }
+      ]
+    },
+    {
+      "id": "20.2",
+      "title": "Guest response and feedback",
+      "mindset": "Operations",
+      "audience": "CMO",
+      "reader_question": "What do guests say or do after a touchpoint?",
+      "treatment": "Audience portraits",
+      "construction": "Circles identify people or groups. Each line pairs an audience with its own evidence or need.",
+      "asset": "assets/examples/20-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First audience",
+          "example_label": "First-time guests",
+          "example_note": "Interview first-time visitors at the welcome desk after arrival."
+        },
+        {
+          "number": 2,
+          "meaning": "Second audience",
+          "example_label": "Returning guests",
+          "example_note": "Ask returning guests at the Annex how they found their way."
+        },
+        {
+          "number": 3,
+          "meaning": "First audience's observation",
+          "example_label": "Asked for access",
+          "example_note": "Three guests asked staff about step-free access in the illustrative feedback log."
+        },
+        {
+          "number": 4,
+          "meaning": "Second audience's observation",
+          "example_label": "Used the Annex",
+          "example_note": "An illustrative count of twelve returning guests used the Annex entrance."
+        }
+      ]
+    },
+    {
+      "id": "20.3",
+      "title": "Issue handoffs",
+      "mindset": "Operations",
+      "audience": "CMO",
+      "reader_question": "Who takes over when a reported issue needs correction?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/20-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First owner or lane",
+          "example_label": "Guest support",
+          "example_note": "Guest support records the confusing wording and where the guest saw it."
+        },
+        {
+          "number": 2,
+          "meaning": "Receiving owner or lane",
+          "example_label": "Campaign owner",
+          "example_note": "The campaign owner owns invitation copy and sends the corrected version."
+        },
+        {
+          "number": 3,
+          "meaning": "Trigger or handoff action",
+          "example_label": "Log door confusion",
+          "example_note": "Send the text that visitors misread and the expected entrance name."
+        },
+        {
+          "number": 4,
+          "meaning": "Receipt or follow-up",
+          "example_label": "Revise the invite",
+          "example_note": "Replace the old wording with Main Hall entrance and check the revised link."
+        }
+      ]
+    },
+    {
+      "id": "21.1",
+      "title": "Run-rate trend",
+      "mindset": "Operations",
+      "audience": "CFO",
+      "reader_question": "How is operating cost changing over time?",
+      "treatment": "Time series",
+      "construction": "Horizontal position is time and vertical position is cost. Values are illustrative. Break the line where data are missing.",
+      "asset": "assets/examples/21-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First time and observation",
+          "example_label": "Week 1:7",
+          "example_note": "Week one logged $700 for venue time and door coverage."
+        },
+        {
+          "number": 2,
+          "meaning": "Second time and observation",
+          "example_label": "Week 2:9",
+          "example_note": "Week two rose to $900 after adding a second greeter."
+        },
+        {
+          "number": 3,
+          "meaning": "Third time and observation",
+          "example_label": "Week 3:8",
+          "example_note": "Week three logged $800 after shortening the second shift."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth time and observation",
+          "example_label": "Week 4:6",
+          "example_note": "Week four fell to $600 after the morning rush was staffed for fewer hours."
+        }
+      ]
+    },
+    {
+      "id": "21.2",
+      "title": "Budget versus actual",
+      "mindset": "Operations",
+      "audience": "CFO",
+      "reader_question": "Where does actual spending differ from the plan?",
+      "treatment": "Paired bars",
+      "construction": "Solid and outlined bars show the two series on a shared zero. The values are illustrative. Compare equal categories, periods and units.",
+      "asset": "assets/examples/21-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its two values",
+          "example_label": "Venue:7–7",
+          "example_note": "Venue cost matched the $700 budget."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its two values",
+          "example_label": "Staff:5–6",
+          "example_note": "Staffing was budgeted at $500 and cost $600."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its two values",
+          "example_label": "Supplies:2–1",
+          "example_note": "Supplies were budgeted at $200 and cost $100."
+        }
+      ]
+    },
+    {
+      "id": "21.3",
+      "title": "Recovery cost",
+      "mindset": "Operations",
+      "audience": "CFO",
+      "reader_question": "What costs can be attributed to an incident or recovery?",
+      "treatment": "Horizontal bars",
+      "construction": "Length measures one quantity from a shared zero. Values are illustrative. Use the same unit and period.",
+      "asset": "assets/examples/21-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First category and its value",
+          "example_label": "Overtime:120",
+          "example_note": "Two extra labor hours cost $120 during the queue recovery."
+        },
+        {
+          "number": 2,
+          "meaning": "Second category and its value",
+          "example_label": "Spare scanner:80",
+          "example_note": "An $80 rental restored a second scanning station."
+        },
+        {
+          "number": 3,
+          "meaning": "Third category and its value",
+          "example_label": "Guest credits:30",
+          "example_note": "A separate $30 credit covered the delayed booking."
+        }
+      ]
+    },
+    {
+      "id": "22.1",
+      "title": "Observed coverage and gaps",
+      "mindset": "Operations",
+      "audience": "CSO",
+      "reader_question": "Where is the service reaching people and where is it falling short?",
+      "treatment": "Zone map",
+      "construction": "Boundaries group elements by place, ownership or coverage. Zone sizes are illustrative.",
+      "asset": "assets/examples/22-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First zone",
+          "example_label": "Main Hall",
+          "example_note": "The Main Hall used the shared roster during the nine o’clock opening window."
+        },
+        {
+          "number": 2,
+          "meaning": "Second zone",
+          "example_label": "Annex",
+          "example_note": "The Annex took walk-ups at the same time using an independent roster."
+        },
+        {
+          "number": 3,
+          "meaning": "First item or observation",
+          "example_label": "48 scanned",
+          "example_note": "Main Hall scanner records show 48 illustrative check-ins from 09:00 to 09:30."
+        },
+        {
+          "number": 4,
+          "meaning": "Second item or observation",
+          "example_label": "No count",
+          "example_note": "The Annex roster was unavailable during review, so coverage is unknown."
+        }
+      ]
+    },
+    {
+      "id": "22.2",
+      "title": "Stakeholder handoffs",
+      "mindset": "Operations",
+      "audience": "CSO",
+      "reader_question": "Where does responsibility transfer across groups?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/22-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First owner or lane",
+          "example_label": "Venue crew",
+          "example_note": "The venue crew clears the exit and sets the room up before handoff."
+        },
+        {
+          "number": 2,
+          "meaning": "Receiving owner or lane",
+          "example_label": "Repair team",
+          "example_note": "The repair team takes responsibility for admitting session guests."
+        },
+        {
+          "number": 3,
+          "meaning": "Trigger or handoff action",
+          "example_label": "Open the Annex",
+          "example_note": "The venue crew communicates that the doorway and accessible route are clear."
+        },
+        {
+          "number": 4,
+          "meaning": "Receipt or follow-up",
+          "example_label": "Accept the room",
+          "example_note": "The repair lead acknowledges the handoff and opens the queue."
+        }
+      ]
+    },
+    {
+      "id": "22.3",
+      "title": "Operating exposure",
+      "mindset": "Operations",
+      "audience": "CSO",
+      "reader_question": "Where does live delivery depend on a fragile condition?",
+      "treatment": "Relationship map",
+      "construction": "Each line indicates one direct dependency or exchange. Describe its concrete meaning in the notes.",
+      "asset": "assets/examples/22-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Focal part or outcome",
+          "example_label": "Main Hall entry",
+          "example_note": "Main Hall entry needs working scanners and current admission records."
+        },
+        {
+          "number": 2,
+          "meaning": "First related part and its exchange",
+          "example_label": "One charger",
+          "example_note": "Only one charger was confirmed in the example shift log. A second charger is the next mitigation."
+        },
+        {
+          "number": 3,
+          "meaning": "Second related part and its exchange",
+          "example_label": "Local roster",
+          "example_note": "A current printed copy keeps the welcome desk operational during a connectivity issue."
+        },
+        {
+          "number": 4,
+          "meaning": "Third related part and its exchange",
+          "example_label": "Door Wi-Fi",
+          "example_note": "Door Wi-Fi refreshes the device roster. Loss of Wi-Fi triggers a freshness check."
+        }
+      ]
+    },
+    {
+      "id": "23.1",
+      "title": "Daily operating timeline",
+      "mindset": "Operations",
+      "audience": "COO",
+      "reader_question": "When does work happen and who takes over?",
+      "treatment": "Milestone timeline",
+      "construction": "Markers read left to right. Spacing represents order here. Use a time scale when dates or durations matter.",
+      "asset": "assets/examples/23-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First milestone",
+          "example_label": "08:30 setup",
+          "example_note": "The opening lead sets up the Main Hall and checks the Annex entrance at 08:30."
+        },
+        {
+          "number": 2,
+          "meaning": "Second milestone",
+          "example_label": "09:00 open",
+          "example_note": "Both doors open at 09:00 after the duty lead checks staffing."
+        },
+        {
+          "number": 3,
+          "meaning": "Third milestone",
+          "example_label": "10:30 crew swap",
+          "example_note": "The two lead greeters overlap from 10:25 to 10:30 to transfer exceptions."
+        },
+        {
+          "number": 4,
+          "meaning": "Fourth milestone",
+          "example_label": "12:00 close",
+          "example_note": "At noon the duty lead closes entry and confirms the final count."
+        }
+      ]
+    },
+    {
+      "id": "23.2",
+      "title": "Handoff sequence",
+      "mindset": "Operations",
+      "audience": "COO",
+      "reader_question": "What action or signal transfers work to the next owner?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/23-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First owner or lane",
+          "example_label": "Morning crew",
+          "example_note": "The morning lead owns the desk until transfer is confirmed."
+        },
+        {
+          "number": 2,
+          "meaning": "Receiving owner or lane",
+          "example_label": "Midday crew",
+          "example_note": "The midday lead reviews open cases before taking the station."
+        },
+        {
+          "number": 3,
+          "meaning": "Trigger or handoff action",
+          "example_label": "Send open cases",
+          "example_note": "The opening crew passes the exception sheet, scanner status and desk key."
+        },
+        {
+          "number": 4,
+          "meaning": "Receipt or follow-up",
+          "example_label": "Accept the desk",
+          "example_note": "The midday lead confirms receipt and tells volunteers which cases remain open."
+        }
+      ]
+    },
+    {
+      "id": "23.3",
+      "title": "Incident and recovery",
+      "mindset": "Operations",
+      "audience": "COO",
+      "reader_question": "What happens during interruption and how does service resume?",
+      "treatment": "Step flow",
+      "construction": "Lines join consecutive steps. Numbers guide the reading order. Include a branch if it changes the next action.",
+      "asset": "assets/examples/23-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting action",
+          "example_label": "Flag scanner fault",
+          "example_note": "Two consecutive failed test scans trigger a fault call."
+        },
+        {
+          "number": 2,
+          "meaning": "Next action",
+          "example_label": "Open paper lane",
+          "example_note": "The welcome desk starts paper admission using the current copy."
+        },
+        {
+          "number": 3,
+          "meaning": "Follow-up action or check",
+          "example_label": "Test both scanners",
+          "example_note": "A technician checks both devices against a known ticket and validates that the roster is current."
+        },
+        {
+          "number": 4,
+          "meaning": "Finished action or result",
+          "example_label": "Resume QR entry",
+          "example_note": "The duty lead observes a successful QR entry and closes the paper lane."
+        }
+      ]
+    },
+    {
+      "id": "24.1",
+      "title": "User task flow",
+      "mindset": "Operations",
+      "audience": "CTO",
+      "reader_question": "What does someone do, and what happens next?",
+      "treatment": "Decision flow",
+      "construction": "The first step leads to a diamond. Yes and No label the conditions for each branch.",
+      "asset": "assets/examples/24-1.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting state or event",
+          "example_label": "Show QR ticket",
+          "example_note": "At the Main Hall, open the QR ticket from the confirmation email."
+        },
+        {
+          "number": 2,
+          "meaning": "Condition to evaluate",
+          "example_label": "Ticket accepted?",
+          "example_note": "The scanner checks whether the ticket exists and is eligible for the current session."
+        },
+        {
+          "number": 3,
+          "meaning": "Outcome if true",
+          "example_label": "Enter Main Hall",
+          "example_note": "A green result clears the guest for the Main Hall."
+        },
+        {
+          "number": 4,
+          "meaning": "Outcome if false",
+          "example_label": "See welcome desk",
+          "example_note": "An unclear or rejected ticket goes to the welcome desk for roster lookup."
+        }
+      ]
+    },
+    {
+      "id": "24.2",
+      "title": "Operating process",
+      "mindset": "Operations",
+      "audience": "CTO",
+      "reader_question": "What work is done routinely and who takes over?",
+      "treatment": "Ownership lanes",
+      "construction": "Lanes identify owners or work groups. The diagonal connects the sending and receiving actions.",
+      "asset": "assets/examples/24-2.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "First owner or lane",
+          "example_label": "Entry operator",
+          "example_note": "The entry operator owns the opening scanner check."
+        },
+        {
+          "number": 2,
+          "meaning": "Receiving owner or lane",
+          "example_label": "Ops lead",
+          "example_note": "The ops lead accepts the operating state and owns any backlog."
+        },
+        {
+          "number": 3,
+          "meaning": "Trigger or handoff action",
+          "example_label": "Log test scan",
+          "example_note": "Before opening, scan the known QR ticket and log the result and roster timestamp."
+        },
+        {
+          "number": 4,
+          "meaning": "Receipt or follow-up",
+          "example_label": "Accept shift log",
+          "example_note": "The ops lead confirms the shift log and authorizes the scanner lane to open."
+        }
+      ]
+    },
+    {
+      "id": "24.3",
+      "title": "Troubleshooting and recovery",
+      "mindset": "Operations",
+      "audience": "CTO",
+      "reader_question": "What is the next diagnostic check or recovery action?",
+      "treatment": "Decision flow",
+      "construction": "The first step leads to a diamond. Yes and No label the conditions for each branch.",
+      "asset": "assets/examples/24-3.svg",
+      "reference": "references/operations.md",
+      "parts": [
+        {
+          "number": 1,
+          "meaning": "Starting state or event",
+          "example_label": "Scan failed",
+          "example_note": "The operator sees a rejected scan and starts the diagnostic check."
+        },
+        {
+          "number": 2,
+          "meaning": "Condition to evaluate",
+          "example_label": "Test ticket works?",
+          "example_note": "Scan the known valid example ticket on the same device."
+        },
+        {
+          "number": 3,
+          "meaning": "Outcome if true",
+          "example_label": "Check guest ticket",
+          "example_note": "When the test succeeds, verify the guest’s session time and ticket reference."
+        },
+        {
+          "number": 4,
+          "meaning": "Outcome if false",
+          "example_label": "Switch scanner",
+          "example_note": "When the test fails, use the standby scanner and report the original device."
+        }
+      ]
+    }
+  ]
+}

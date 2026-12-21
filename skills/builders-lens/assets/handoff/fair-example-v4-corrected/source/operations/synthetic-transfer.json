@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "register": {
+    "account_owner": "Customer",
+    "permissions": "Test editor; no production access",
+    "approved_location": "Customer-approved secure channel; no secret recorded",
+    "recovery": "Separate synthetic recovery route",
+    "obligations": "Review access and monitoring monthly",
+    "cost": "Unknown; customer to confirm",
+    "renewal": "Unknown; customer to confirm",
+    "transfer_status": "Illustrative only; pending actual transfer"
+  },
+  "transfer": {
+    "performer": "Fictional operator",
+    "checker": "Fictional independent reviewer",
+    "recovery_test": "Proposed separate synthetic recovery; not executed",
+    "status": "unverified"
+  },
+  "missing_owner": {
+    "state": "hold",
+    "next_decision": "Customer assigns the patch owner before patching"
+  },
+  "cases": {
+    "upload": {
+      "performer": "Operations",
+      "checker": "Support",
+      "approver": "Customer if required",
+      "escalation": "Support then Engineering",
+      "status": "fictional; not observed"
+    },
+    "deployment": {
+      "performer": "Engineering",
+      "checker": "Operations",
+      "approver": "Authorized release owner",
+      "escalation": "Strategy for material risk",
+      "status": "fictional; not observed"
+    },
+    "incident": {
+      "performer": "Support",
+      "checker": "Operations",
+      "approver": "Customer if required",
+      "escalation": "Engineering for complex defects",
+      "status": "fictional; not observed"
+    },
+    "qa_failure": {
+      "performer": "Operations",
+      "checker": "Support",
+      "approver": "Customer if required",
+      "escalation": "Engineering for repair",
+      "status": "fictional; not observed"
+    },
+    "account_recovery": {
+      "performer": "Operations",
+      "checker": "Separate reviewer",
+      "approver": "Customer",
+      "escalation": "Strategy if access remains unavailable",
+      "status": "fictional; not observed"
+    },
+    "renewal": {
+      "performer": "Operations",
+      "checker": "Customer",
+      "approver": "Customer",
+      "escalation": "Strategy if ownership is missing",
+      "status": "fictional; not observed"
+    }
+  },
+  "security_review": "Architecture review pending",
+  "monitoring": "Owner and check pending",
+  "backup": "Owner and check pending",
+  "restore": "Safe copy and observed result pending",
+  "maintenance": "Patch owner missing; held",
+  "licenses": "Inventory pending",
+  "support": "Support owner pending",
+  "proof_status": "Example only. No actual transfer, recovery, independent check or secret inspection was performed."
+}

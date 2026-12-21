@@ -1,0 +1,132 @@
+{
+  "product": "Fictional fair desk",
+  "pages": [
+    {
+      "title": "Enter the guest name",
+      "image": "01-entry.png",
+      "steps": [
+        {
+          "heading": "Enter the guest name",
+          "sentences": [
+            "Enter Example Guest in Guest name.",
+            "The field is below Register a guest.",
+            "The name is ready to check in."
+          ],
+          "box": [
+            229,
+            247,
+            611,
+            303
+          ],
+          "shape": "rectangle",
+          "edge": "top"
+        }
+      ]
+    },
+    {
+      "title": "Check in the guest",
+      "image": "02-checkin.png",
+      "steps": [
+        {
+          "heading": "Check in the guest",
+          "sentences": [
+            "Click Check in.",
+            "The button is beside Guest name.",
+            "The saved check-in and ticket section appear."
+          ],
+          "box": [
+            601,
+            246,
+            722,
+            304
+          ],
+          "shape": "rectangle"
+        }
+      ]
+    },
+    {
+      "title": "Upload the ticket",
+      "image": "03-upload.png",
+      "steps": [
+        {
+          "heading": "Upload the ticket",
+          "sentences": [
+            "Click Upload ticket.",
+            "The button is in the Ticket upload section.",
+            "The upload button is ready."
+          ],
+          "box": [
+            229,
+            537,
+            392,
+            595
+          ],
+          "shape": "rectangle"
+        }
+      ]
+    },
+    {
+      "title": "Retry the upload",
+      "image": "04-retry.png",
+      "steps": [
+        {
+          "heading": "Retry the upload",
+          "sentences": [
+            "Click Retry upload.",
+            "The button is below the failure message.",
+            "Ticket uploaded appears and the check-in remains visible."
+          ],
+          "box": [
+            229,
+            679,
+            388,
+            737
+          ],
+          "shape": "rectangle"
+        }
+      ]
+    },
+    {
+      "title": "Confirm the result",
+      "image": "05-success.png",
+      "steps": [
+        {
+          "heading": "Confirm the result",
+          "sentences": [
+            "Read Ticket uploaded.",
+            "The message is below Upload ticket.",
+            "Confirm the guest check-in remains visible above."
+          ],
+          "box": [
+            229,
+            603,
+            1051,
+            661
+          ],
+          "shape": "rectangle"
+        }
+      ]
+    },
+    {
+      "title": "Recover from a blank guest name",
+      "image": "06-blank-name.png",
+      "steps": [
+        {
+          "heading": "Enter the missing name",
+          "sentences": [
+            "The status below the field reads \u201cEnter a guest name.\u201d",
+            "Fill in Guest name and select Check in again.",
+            "The confirmation and Ticket upload section appear."
+          ],
+          "box": [
+            230,
+            313,
+            1050,
+            345
+          ],
+          "shape": "rectangle"
+        }
+      ]
+    }
+  ]
+}

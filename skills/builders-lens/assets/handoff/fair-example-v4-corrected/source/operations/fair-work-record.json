@@ -1,0 +1,147 @@
+{
+  "fictional": true,
+  "source": "Fair organizer: volunteers need a reliable check-in handoff.",
+  "expected": "A volunteer can identify who receives the next shift.",
+  "columns": [
+    "Date",
+    "Person",
+    "Description",
+    "Task detail",
+    "Notes"
+  ],
+  "baseline": {
+    "revision": "REV-01",
+    "outcome": "Prepare a check-in handoff and its verification",
+    "integration_owner": "ST",
+    "scope": "Local fictional fixture only",
+    "dependencies": [
+      "Volunteer roster before handoff check"
+    ],
+    "independent": [
+      "Draft guidance",
+      "Inspect existing check-in"
+    ]
+  },
+  "current_plan": {
+    "revision": "REV-02",
+    "change": "Add missing shift recipient after review",
+    "held": "Provider decision outside approved scope",
+    "continue": "Other authorized tasks"
+  },
+  "discovery": {
+    "Strategy": "Outcome and update point recorded; attendance unknown.",
+    "Architecture": "Handoff boundary noted; roster source unknown.",
+    "Engineering": "Fixture supports a local check; real system unknown.",
+    "Operations": "Volunteer needs a named recipient.",
+    "Support": "Missing recipient produces an ambiguous handoff."
+  },
+  "rows": [
+    {
+      "date": "2026-01-01",
+      "person": "ST",
+      "description": "Milestone: Fair check-in",
+      "task_detail": "1. Agree result and evidence.",
+      "notes": "See REQ-01."
+    },
+    {
+      "date": "2026-01-01",
+      "person": "OP",
+      "description": "Objective: Named handoff",
+      "task_detail": "1. Identify receiving shift.",
+      "notes": "See DEC-01."
+    },
+    {
+      "date": "2026-01-02",
+      "person": "OP",
+      "description": "Task: Check handoff",
+      "task_detail": "1. Open fixture. 2. Identify recipient. 3. Record result.",
+      "notes": "See TASK-01 and CHECK-01."
+    },
+    {
+      "date": "2026-01-03",
+      "person": "SU",
+      "description": "Task: Follow up on roster",
+      "task_detail": "1. Request roster confirmation.",
+      "notes": "Separate future action.",
+      "due": "2026-01-03"
+    }
+  ],
+  "rapid_notes": [
+    {
+      "id": "failed-check",
+      "timestamp": "2026-01-02 09:00",
+      "author": "OP",
+      "marker": "o",
+      "text": "Recipient absent in fixture."
+    },
+    {
+      "id": "child-a",
+      "parent": "failed-check",
+      "timestamp": "2026-01-02 09:01",
+      "author": "OP",
+      "marker": "-",
+      "text": "Current guide points to the wrong handoff."
+    },
+    {
+      "id": "child-b",
+      "parent": "failed-check",
+      "timestamp": "2026-01-02 09:02",
+      "author": "SU",
+      "marker": "-",
+      "text": "Previous screen evidence is stale."
+    },
+    {
+      "id": "followup",
+      "timestamp": "2026-01-02 09:03",
+      "author": "SU",
+      "marker": "+",
+      "text": "Ask roster owner to confirm recipient."
+    },
+    {
+      "id": "future",
+      "timestamp": "2026-01-02 09:04",
+      "author": "OP",
+      "marker": "-",
+      "text": "Roster expected tomorrow.",
+      "future_date": "2026-01-03"
+    }
+  ],
+  "future_action_date": "2026-01-03",
+  "trace": {
+    "requirement": "REQ-01",
+    "decision": "DEC-01",
+    "ticket": "TASK-01",
+    "revision": "REV-01",
+    "check": "CHECK-01",
+    "evidence": "EVID-01",
+    "author": "OP",
+    "checker": "SU",
+    "status": "illustrative failed check; not observed",
+    "guide_page": 21,
+    "current_proof": "source/record.json"
+  },
+  "review": {
+    "build_steps_started": 0,
+    "result": "Advice and plan prepared only"
+  },
+  "build": {
+    "completed_authorized_steps": 1,
+    "result": "Fictional bounded fixture edit, described but not run"
+  },
+  "correction": {
+    "source": "Organizer: take it back; the handoff is missed.",
+    "identification": "REQ-02 links REQ-01",
+    "management": "ST assigns OP repair and SU recheck",
+    "previous_evidence": "EVID-01",
+    "old_status": "stale",
+    "affected": [
+      "CHECK-01",
+      "screen capture",
+      "guide page"
+    ],
+    "unaffected": "Original outcome",
+    "new_revision": "REV-02",
+    "retest": "CHECK-02 pending actual run",
+    "prior_closing": "Preserved if one exists"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "decision_register": [
+    {
+      "id": "DEC-01",
+      "question": "How is the next shift identified?",
+      "evidence": "REQ-01 and REQ-02, fictional reports",
+      "decision": "Propose named recipient",
+      "reason": "Reduce ambiguous handoff",
+      "alternatives": [
+        "verbal handoff"
+      ],
+      "tradeoffs": "Roster ownership required",
+      "owner": "project lead",
+      "status": "proposed",
+      "reconsider": "After actual user check"
+    }
+  ],
+  "deliverables": [
+    {
+      "asset": "support/fair-checkin.html",
+      "owner": "example maintainer",
+      "version": "checkout candidate",
+      "location": "source/support/",
+      "access": "local browser",
+      "rights": "fictional fixture",
+      "transfer": "illustrative only"
+    },
+    {
+      "asset": "visual/hours.html and booking.html",
+      "owner": "example maintainer",
+      "version": "checkout candidate",
+      "location": "source/visual/",
+      "access": "local browser",
+      "rights": "local example",
+      "transfer": "illustrative only"
+    },
+    {
+      "asset": "operations/*.json",
+      "owner": "project lead",
+      "version": "checkout candidate",
+      "location": "source/operations/",
+      "access": "local file",
+      "rights": "fictional",
+      "transfer": "not transferred"
+    }
+  ]
+}

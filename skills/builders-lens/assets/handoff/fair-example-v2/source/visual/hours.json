@@ -1,0 +1,27 @@
+{
+  "title": "Edit and publish holiday hours",
+  "reader_question": "What should the site team prepare or verify before handing back the hours page?",
+  "steps": [
+    {
+      "label": "Define holiday hours",
+      "action": "Ask the site owner to confirm the dates, time zone and exceptional hours.",
+      "check": "Compare the staging brief with the signed schedule."
+    },
+    {
+      "label": "Prepare the edit",
+      "action": "Update the existing page on the approved staging copy.",
+      "check": "Compare the published preview with the approved schedule."
+    },
+    {
+      "label": "Check phone layout",
+      "action": "Read the preview on a phone and a desktop with keyboard navigation.",
+      "check": "Restore the previous copy on staging and confirm that the earlier hours return."
+    },
+    {
+      "label": "Hand back editing instructions",
+      "action": "Give the owner the publishing and reversal instructions.",
+      "check": "Have the owner perform both tasks on the authorized copy before handoff."
+    }
+  ],
+  "question_type": "sequence"
+}

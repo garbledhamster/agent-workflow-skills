@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From pilot evidence to a decision</title>
+<style>
+@page { size: letter; margin: .65in; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f2e9; color: #172633; font: 1rem/1.55 system-ui, sans-serif; }
+main { max-width: 48rem; margin: 0 auto; padding: clamp(1rem, 5vw, 2.6rem); }
+h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.12; }
+figure { margin: 1.45rem 0; }
+svg { display: block; width: 100%; height: auto; background: #fffaf1; border: 1px solid #82796e; border-radius: .35rem; font: 19px Consolas, monospace; }
+.rail { fill: none; stroke: #384b59; stroke-width: 2; }
+.node { fill: #f7f2e9; stroke: #172633; stroke-width: 1.6; }
+.label, .badge { text-anchor: middle; dominant-baseline: central; }
+.badge { fill: white; font-size: 15px; }
+.mark { fill: black; }
+figcaption { margin-block-start: .45rem; color: #3f4f57; }
+ol { padding-inline-start: 1.5rem; }
+li { margin-block: .7rem; }
+a { color: #174d68; }
+@media print {
+  body { background: white; }
+  main { padding: 0; }
+  svg { max-height: 3.15in; }
+  figure, li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>From pilot evidence to a decision</h1>
+<p>What does the owner need to see before deciding whether to expand?</p>
+<p><a href="room-booking-pilot.md">Open the worked room-booking report and evidence</a>.</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 432" role="img" aria-labelledby="diagram-title diagram-summary">
+  <title id="diagram-title">Evidence paths for an expansion decision</title>
+  <desc id="diagram-summary">The owner’s goal defines a measure and an operating requirement. Both feed the five-seat record. Strategy weighs that record and writes a report the owner can act on.</desc>
+  <path class="rail" d="M305 67 V87 H150 V109 M305 87 H460 V109 M150 155 V179 H305 V200 M460 155 V179 H305 M305 246 V280 M305 326 V360"/>
+  <rect class="node" x="185" y="21" width="240" height="46" rx="4"/>
+  <rect class="node" x="25" y="109" width="250" height="46" rx="4"/>
+  <rect class="node" x="335" y="109" width="250" height="46" rx="4"/>
+  <rect class="node" x="185" y="200" width="240" height="46" rx="4"/>
+  <rect class="node" x="185" y="280" width="240" height="46" rx="4"/>
+  <rect class="node" x="185" y="360" width="240" height="46" rx="4"/>
+  <text class="label" x="305" y="44">Owner’s goal</text>
+  <text class="label" x="150" y="132">Measured result</text>
+  <text class="label" x="460" y="132">Operating requirement</text>
+  <text class="label" x="305" y="223">Five-seat record</text>
+  <text class="label" x="305" y="303">Recommendation</text>
+  <text class="label" x="305" y="383">Owner report</text>
+  <circle class="mark" cx="166" cy="44" r="13"/>
+  <circle class="mark" cx="42" cy="93" r="13"/>
+  <circle class="mark" cx="564" cy="93" r="13"/>
+  <circle class="mark" cx="166" cy="223" r="13"/>
+  <circle class="mark" cx="166" cy="303" r="13"/>
+  <circle class="mark" cx="166" cy="383" r="13"/>
+  <text class="badge" x="166" y="44">1</text>
+  <text class="badge" x="42" y="93">2</text>
+  <text class="badge" x="564" y="93">3</text>
+  <text class="badge" x="166" y="223">4</text>
+  <text class="badge" x="166" y="303">5</text>
+  <text class="badge" x="166" y="383">6</text>
+</svg>
+<figcaption>Strategy 01.3 · Success conditions. The lines show which information feeds the decision.</figcaption>
+</figure>
+
+<ol>
+<li id="part-1"><strong>Owner’s goal.</strong> Supply the goal and the decision it raises. Name who can make it.</li>
+<li id="part-2"><strong>Measured result.</strong> Supply the metric, numerator, denominator, periods and source. State a known gap before interpreting the comparison.</li>
+<li id="part-3"><strong>Operating requirement.</strong> Supply the condition that must stay true and the routes where it is checked. Leave an untested route visible.</li>
+<li id="part-4"><strong>Five-seat record.</strong> Give each finding its source and revision, performer and checker, uncertainty, owner and recheck. Link to the exact evidence.</li>
+<li id="part-5"><strong>Strategy recommendation.</strong> Weigh the <a href="#part-2">measured result</a> and <a href="#part-3">operating requirement</a> using the shared record. Hold the affected decision while an essential check fails or remains open. Update the recommendation when the evidence changes.</li>
+<li id="part-6"><strong>Owner report.</strong> Lead with the recommendation, then give the comparison, observed facts, unknowns, owners and approval gate. Link each factual statement to the <a href="#part-4">shared record</a>. The owner decides.</li>
+</ol>
+</main>
+</body>
+</html>

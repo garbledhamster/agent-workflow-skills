@@ -1,0 +1,91 @@
+{
+  "fictional": true,
+  "package": "Complete example; unfinished",
+  "reader_paths": {
+    "owner": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      13,
+      15,
+      16
+    ],
+    "employee": [
+      4,
+      5,
+      6,
+      7,
+      14
+    ],
+    "maintainer": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "page_map": {
+    "Executive Summary": 2,
+    "Original Objectives": 3,
+    "Scope of Work": 4,
+    "Final Product": 5,
+    "How It Works": 11,
+    "Common Procedures": 12,
+    "Standard Operating Procedures": 13,
+    "Technical Documentation": 14,
+    "Security and Risk Assessment": 15,
+    "Access and Ownership Register": 16,
+    "System Administration and Maintenance": 17,
+    "Deployment and Environment Records": 18,
+    "Proof of Completion": 19,
+    "Support and Recovery": 20,
+    "Strategic Assessment": 21,
+    "Customer Acceptance": 22
+  },
+  "trace": {
+    "requirement": "REQ-01",
+    "decision": "DEC-01",
+    "ticket": "TASK-01",
+    "author": "OP (fictional)",
+    "checker": "SU (fictional; no actual independent verification)",
+    "old": {
+      "revision": "REV-01",
+      "check": "CHECK-01",
+      "evidence": "EVID-01",
+      "status": "stale",
+      "guide_page": 19
+    },
+    "current": {
+      "revision": "REV-02",
+      "check": "CHECK-02",
+      "evidence": "not yet available",
+      "status": "retest pending",
+      "guide_page": 19
+    }
+  },
+  "takeover": {
+    "status": "not independently rehearsed",
+    "owner": "project lead",
+    "next": "Give only package and authorized access to independent reviewer"
+  },
+  "acceptance": {
+    "status": "pending customer decision",
+    "revision": "REV-02",
+    "signer": null,
+    "date": null
+  },
+  "release": {
+    "status": "held",
+    "authority": "not assigned",
+    "mandatory_checks": [
+      "corrected journey",
+      "security review",
+      "independent takeover"
+    ]
+  }
+}

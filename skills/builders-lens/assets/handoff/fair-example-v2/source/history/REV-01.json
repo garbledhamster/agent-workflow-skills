@@ -1,0 +1,11 @@
+{
+  "fictional": true,
+  "trace": {
+    "revision": "REV-01",
+    "check": "CHECK-01",
+    "evidence": "EVID-01",
+    "status": "stale",
+    "guide_page": 19
+  },
+  "reason": "Illustrative prior result retained after REQ-02; not an observed failure."
+}

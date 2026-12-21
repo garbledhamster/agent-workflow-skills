@@ -1,0 +1,144 @@
+{
+  "fictional": true,
+  "package": "Complete example; unfinished",
+  "reader_paths": {
+    "owner": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      13,
+      15,
+      16
+    ],
+    "employee": [
+      4,
+      5,
+      6,
+      7,
+      14
+    ],
+    "maintainer": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "page_map": {
+    "Executive Summary": 3,
+    "Original Objectives": 4,
+    "Scope of Work": 5,
+    "Final Product": 6,
+    "How It Works": 13,
+    "Common Procedures": 14,
+    "Standard Operating Procedures": 15,
+    "Technical Documentation": 16,
+    "Security and Risk Assessment": 17,
+    "Access and Ownership Register": 18,
+    "System Administration and Maintenance": 19,
+    "Deployment and Environment Records": 20,
+    "Proof of Completion": 21,
+    "Support and Recovery": 22,
+    "Strategic Assessment": 23,
+    "Customer Acceptance": 24
+  },
+  "trace": {
+    "requirement": "REQ-01",
+    "decision": "DEC-01",
+    "ticket": "TASK-01",
+    "author": "OP (fictional)",
+    "checker": "SU (fictional; no actual independent verification)",
+    "old": {
+      "revision": "REV-01",
+      "check": "CHECK-01",
+      "evidence": "EVID-01",
+      "evidence_file": "source/history/REV-01.json",
+      "status": "stale",
+      "guide_page": 21
+    },
+    "current": {
+      "revision": "REV-02",
+      "check": "CHECK-02",
+      "evidence": "not yet available",
+      "status": "retest pending",
+      "guide_page": 21
+    }
+  },
+  "requirements": {
+    "REQ-01": {
+      "decision": "DEC-01",
+      "ticket": "TASK-01",
+      "check": "CHECK-02",
+      "revision": "REV-02",
+      "environment": "Fictional local fair desk; check has not run",
+      "performer": "OP (assigned in example)",
+      "checker": "SU (assigned in example)",
+      "owner": "Operations (fictional)",
+      "evidence": "source/operations/fair-work-record.json",
+      "evidence_scope": "Reported problem and planned recheck",
+      "guide_page": 21,
+      "result": "Pending. A volunteer identifying the named receiving shift has not been observed."
+    },
+    "REQ-02": {
+      "decision": "DEC-01",
+      "ticket": "TASK-01",
+      "check": "CHECK-02",
+      "revision": "REV-02",
+      "environment": "Fictional local fair desk; check has not run",
+      "performer": "OP (assigned in example)",
+      "checker": "SU (assigned in example)",
+      "owner": "Operations (fictional)",
+      "evidence": "source/operations/fair-work-record.json",
+      "evidence_scope": "Reported problem and planned recheck",
+      "guide_page": 21,
+      "result": "Pending. The organizer reported a missed handoff. Recovery has not been observed."
+    }
+  },
+  "takeover": {
+    "status": "not independently rehearsed",
+    "owner": "project lead",
+    "next": "Give only package and authorized access to independent reviewer"
+  },
+  "acceptance": {
+    "status": "pending customer decision",
+    "revision": "REV-02",
+    "signer": null,
+    "date": null
+  },
+  "release": {
+    "status": "held",
+    "authority": "not assigned",
+    "mandatory_checks": [
+      "receiving-shift check",
+      "security review",
+      "independent takeover"
+    ]
+  },
+  "screen_correction": {
+    "id": "CHG-01",
+    "request": "Change the heading to Register a guest",
+    "revision": "REV-02",
+    "environment": "local Windows, headless Microsoft Edge 1280x800",
+    "performer": "package author",
+    "checker": "same author; self-check",
+    "owner": "example maintainer",
+    "evidence": "source/correction.json",
+    "prior": "source/history/REV-01",
+    "result": "Heading and check-in recovery observed in a self-check.",
+    "gap": "Independent walkthrough pending",
+    "guide_page": 21
+  },
+  "navigation": {
+    "reader_paths_page": 2,
+    "register_pages": {
+      "decision_register": 25,
+      "deliverables": 26
+    },
+    "proof_evidence_page": 27
+  }
+}

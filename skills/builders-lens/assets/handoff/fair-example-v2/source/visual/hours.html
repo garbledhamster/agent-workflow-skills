@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit and publish holiday hours</title>
+<style>
+@page { size: letter; margin: .65in; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #172633; background: #f7f2e9; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(100%, 54rem); margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1 { margin: 0; line-height: 1.12; }
+figure { margin: 1.5rem 0; }
+.diagram { overflow-x: auto; border: 1px solid #777; background: #faf5eb; }
+.diagram:focus-visible { outline: 2px solid #172633; outline-offset: 3px; }
+svg { display: block; width: 100%; min-width: 30rem; font-family: Consolas, monospace; }
+.rule { stroke: #172633; stroke-width: 1.6; }
+.dot, .milestone { fill: #172633; }
+.milestone, .badge { text-anchor: middle; }
+.badge-circle { fill: black; }
+.badge { fill: white; font-size: 11px; dominant-baseline: central; }
+figcaption { margin-top: .45rem; }
+ol { padding-left: 1.5rem; }
+li + li { margin-top: .65rem; }
+@media print {
+  body { background: white; }
+  main { padding: 0; }
+  .diagram { overflow: visible; }
+  svg { min-width: 0; }
+  figure, li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Edit and publish holiday hours</h1>
+<p>What should the site team prepare or verify before handing back the hours page?</p>
+<figure>
+<div class="diagram" tabindex="0" role="region" aria-label="Timeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 286" role="img" aria-labelledby="diagram-title diagram-purpose">
+<title id="diagram-title">Build sequence</title>
+<desc id="diagram-purpose">Follow the milestones from left to right. The spacing represents order. Each number refers to a note below.</desc>
+<line x1="25" y1="150" x2="535" y2="150" class="rule"/>
+<line x1="82" y1="150" x2="82" y2="120" class="rule"/>
+<circle cx="82" cy="150" r="4" class="dot"/>
+<text x="82" y="95" class="milestone" font-size="10"><tspan x="82" y="95">Define holiday</tspan><tspan x="82" y="111">hours</tspan></text>
+<circle cx="100" cy="167" r="9.5" class="badge-circle"/>
+<text x="100" y="167" class="badge">1</text>
+<line x1="214" y1="150" x2="214" y2="180" class="rule"/>
+<circle cx="214" cy="150" r="4" class="dot"/>
+<text x="214" y="198" class="milestone" font-size="13"><tspan x="214" y="198">Prepare the</tspan><tspan x="214" y="214">edit</tspan></text>
+<circle cx="232" cy="133" r="9.5" class="badge-circle"/>
+<text x="232" y="133" class="badge">2</text>
+<line x1="346" y1="150" x2="346" y2="120" class="rule"/>
+<circle cx="346" cy="150" r="4" class="dot"/>
+<text x="346" y="95" class="milestone" font-size="13"><tspan x="346" y="95">Check phone</tspan><tspan x="346" y="111">layout</tspan></text>
+<circle cx="364" cy="167" r="9.5" class="badge-circle"/>
+<text x="364" y="167" class="badge">3</text>
+<line x1="478" y1="150" x2="478" y2="180" class="rule"/>
+<circle cx="478" cy="150" r="4" class="dot"/>
+<text x="478" y="198" class="milestone" font-size="12"><tspan x="478" y="198">Hand back</tspan><tspan x="478" y="214">editing</tspan><tspan x="478" y="230">instructions</tspan></text>
+<circle cx="496" cy="133" r="9.5" class="badge-circle"/>
+<text x="496" y="133" class="badge">4</text>
+</svg>
+</div>
+<figcaption>Read left to right. The spacing shows build order.</figcaption>
+</figure>
+<ol>
+<li><strong>Define holiday hours</strong> Ask the site owner to confirm the dates, time zone and exceptional hours. Compare the staging brief with the signed schedule.</li>
+<li><strong>Prepare the edit</strong> Update the existing page on the approved staging copy. Compare the published preview with the approved schedule.</li>
+<li><strong>Check phone layout</strong> Read the preview on a phone and a desktop with keyboard navigation. Restore the previous copy on staging and confirm that the earlier hours return.</li>
+<li><strong>Hand back editing instructions</strong> Give the owner the publishing and reversal instructions. Have the owner perform both tasks on the authorized copy before handoff.</li>
+</ol>
+</main>
+</body>
+</html>
