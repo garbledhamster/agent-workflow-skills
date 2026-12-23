@@ -1,0 +1,4 @@
+interface:
+  display_name: "Critique"
+  short_description: "Decide what to critique and how far to go"
+  default_prompt: "Use $critique to critique this and help me decide what to keep, change, or check next."
