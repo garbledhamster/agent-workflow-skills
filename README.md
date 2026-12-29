@@ -14,6 +14,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | --- | --- |
 | [Builder’s Lens](skills/builders-lens/) | Run a five-perspective review or coordinate a project from alignment through handoff. [Package licenses](skills/builders-lens/LICENSE.md). |
 | [Builder’s Domain Expert](skills/builders-domain-expert/SKILL.md) | Choose a domain expert, proof, deliverable, staffing, and session mode, then wait for confirmation before work begins. [License](skills/builders-domain-expert/LICENSE.md). |
+| [Builder’s Domains](skills/builders-domains/SKILL.md) | Describe an ideal in a field, compare domains for an idea, choose specialist roles, or use a domain prompt. [License](skills/builders-domains/LICENSE.md). |
 | [Common Procedure](skills/common-procedure/SKILL.md) | Create an illustrated PDF that shows how to complete an everyday task in an existing product. |
 | [Showcase](skills/showcase/SKILL.md) | Compare visual treatments for a character or collection and assemble an exact-size print proof. Install the full folder for the atlas and renderer. |
 | [Visual Design](skills/visual-design/SKILL.md) | Inventory an app or book, choose a treatment in chat, reuse saved designs, and inspect the rendered result. |
