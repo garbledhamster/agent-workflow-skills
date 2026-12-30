@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ask Builder"
+  short_description: "Explore, review, or verify a product decision"
+  default_prompt: "Use $ask-builder to review the next product decision."
+policy:
+  allow_implicit_invocation: false

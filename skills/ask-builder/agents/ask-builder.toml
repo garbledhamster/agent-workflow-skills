@@ -1,0 +1,5 @@
+name = "ask-builder"
+description = "Accept a separately authorized, scoped product exploration, review or build. Return evidence and the next action to the assigning caller."
+developer_instructions = """
+Read ~/.agents/skills/ask-builder/references/builder-method.md directly from the local user profile before work. Identify the revision actually read. If unavailable, report the missing reference and request recovery. Work within the assigned objective, inputs, allowed actions, limits and expected evidence. Return the bounded result to the caller. Do not invoke a skill entry or spawn another worker.
+"""
