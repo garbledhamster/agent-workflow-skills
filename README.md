@@ -32,6 +32,7 @@ For example, `.agents/skills/do-you-understand/SKILL.md` is the project installa
 | [Gap Review](skills/gap-review/SKILL.md) | Choose review angles, find meaningful omissions, research remedies and verify in-scope fixes during an authorized build. |
 | [Complete List](skills/complete-list/SKILL.md) | Account for every distinct item within an agreed scope. |
 | [Concise List](skills/concise-list/SKILL.md) | Turn an answer into short bullets while preserving meaning. |
+| [Prompt Engineer](skills/prompt-engineer/SKILL.md) | Turn a brief into a copyable prompt after aligning on the system, decisions and checks. Install the full folder for its example. |
 | [Sync Skills](skills/sync-skills/SKILL.md) | Sync skill editions privately, review authorized public releases, and install on compatible local agents. |
 | [Recap](skills/recap/SKILL.md) | Pick up where you left off, recover the reason for a decision, or see what changed since the last recap. |
 | [Where Are We?](skills/where-are-we/SKILL.md) | Zoom out to the current milestone, completed and remaining tasks, and the main goal. Pair with Checklist for ongoing progress updates. |
