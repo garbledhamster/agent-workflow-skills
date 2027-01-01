@@ -8,10 +8,13 @@ Each folder in [`skills/`](skills/) holds a `SKILL.md` and any supporting files 
 
 For example, `.agents/skills/do-you-understand/SKILL.md` is the project installation path for **Do You Understand**. Start a fresh session if your agent needs to reload its catalog, then ask it to use the skill by name. Most skills consist of Markdown instructions. Sync Skills includes a helper that uses Python 3 and Git.
 
+For a skill-only Ask MRI install, copy its core instructions and references and choose any optional tools separately. [Ask MRI installation options](skills/ask-mri/README.md)
+
 ## Skills
 
 | Skill | When to use it |
 | --- | --- |
+| [Ask MRI](skills/ask-mri/README.md) | Learn from historical Windows technician workflows, design original diagnostics, or pick tools from the optional utility library. |
 | [Ask Builder](skills/ask-builder/README.md) | Evaluate an idea, review a product, or verify an authorized change. Includes an optional named Codex agent. |
 | [Builder’s Lens](skills/builders-lens/) | Run a five-perspective review or coordinate a project from alignment through handoff. [Package licenses](skills/builders-lens/LICENSE.md). |
 | [Builder’s Domain Expert](skills/builders-domain-expert/SKILL.md) | Choose a domain expert, proof, deliverable, staffing, and session mode, then wait for confirmation before work begins. [License](skills/builders-domain-expert/LICENSE.md). |

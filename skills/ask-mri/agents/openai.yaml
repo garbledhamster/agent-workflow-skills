@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ask MRI"
+  short_description: "Geek Squad MRI workflows and diagnostic tool design"
+  default_prompt: "Use $ask-mri to turn a Geek Squad MRI workflow into an original Windows utility design with a failure case and a way to verify it."
+policy:
+  allow_implicit_invocation: true
